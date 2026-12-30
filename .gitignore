@@ -1,0 +1,20 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Python
+venv/
+.venv/
+__pycache__/
+
+# Backups and old versions
+*.zip
+*_old/
+*_old.py
+*_before.py
+*.backup.json
+frontend_v1/
+
+# The original web page belongs to TNAU
+data/raw/

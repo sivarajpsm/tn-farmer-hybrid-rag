@@ -1,0 +1,2180 @@
+{
+  "rows": [
+    {
+      "id": "q01",
+      "type": "exact",
+      "question": "What subsidy is there for tractors?",
+      "setup": "FAISS",
+      "retrieved": [
+        "state_5",
+        "central_0_4",
+        "state_6"
+      ],
+      "expected": [
+        "state_5"
+      ],
+      "hit_1": true,
+      "hit_3": true,
+      "total_ms": 9690,
+      "answer": "The subsidy for tractors under the Agricultural Mechanisation Programme is 25% of the cost of the machinery or the ceiling limit prescribed by Government of India for each machinery, whichever is less [state_5].",
+      "written_by": "gpt-4o-mini",
+      "term_recall": 1.0,
+      "grounded": true,
+      "warnings": [],
+      "generation_ms": 6943
+    },
+    {
+      "id": "q01",
+      "type": "exact",
+      "question": "What subsidy is there for tractors?",
+      "setup": "Graph",
+      "retrieved": [],
+      "expected": [
+        "state_5"
+      ],
+      "hit_1": false,
+      "hit_3": false,
+      "total_ms": 113,
+      "answer": "I could not find this in the scheme records.",
+      "written_by": "no evidence",
+      "term_recall": 0.0,
+      "grounded": null,
+      "warnings": [
+        "No evidence was found for this question."
+      ],
+      "generation_ms": 0
+    },
+    {
+      "id": "q01",
+      "type": "exact",
+      "question": "What subsidy is there for tractors?",
+      "setup": "BM25",
+      "retrieved": [
+        "state_6",
+        "state_5",
+        "state_9"
+      ],
+      "expected": [
+        "state_5"
+      ],
+      "hit_1": false,
+      "hit_3": true,
+      "total_ms": 3091,
+      "answer": "The context does not state any subsidy specifically for tractors. It mentions that the Agricultural Mechanisation Programme offers a subsidy of 25% of the cost of machinery or the ceiling limit prescribed by the Government of India, whichever is less, but does not provide details for tractors specifically [state_5].",
+      "written_by": "gpt-4o-mini",
+      "term_recall": 1.0,
+      "grounded": true,
+      "warnings": [],
+      "generation_ms": 3080
+    },
+    {
+      "id": "q01",
+      "type": "exact",
+      "question": "What subsidy is there for tractors?",
+      "setup": "Hybrid",
+      "retrieved": [
+        "state_5",
+        "state_6",
+        "state_7"
+      ],
+      "expected": [
+        "state_5"
+      ],
+      "hit_1": true,
+      "hit_3": true,
+      "total_ms": 5648,
+      "answer": "The subsidy for tractors is 25% of the cost of machinery or the ceiling limit prescribed by Government of India for each machinery, whichever is less [state_5].",
+      "written_by": "gpt-4o-mini",
+      "term_recall": 1.0,
+      "grounded": true,
+      "warnings": [],
+      "generation_ms": 2898
+    },
+    {
+      "id": "q01",
+      "type": "exact",
+      "question": "What subsidy is there for tractors?",
+      "setup": "Hybrid + BM25",
+      "retrieved": [
+        "state_5",
+        "state_6",
+        "state_9"
+      ],
+      "expected": [
+        "state_5"
+      ],
+      "hit_1": true,
+      "hit_3": true,
+      "total_ms": 3546,
+      "answer": "The subsidy for tractors under the Agricultural Mechanisation Programme is 25% of the cost of the machinery or the ceiling limit prescribed by Government of India for each machinery, whichever is less [state_5].",
+      "written_by": "gpt-4o-mini",
+      "term_recall": 1.0,
+      "grounded": true,
+      "warnings": [],
+      "generation_ms": 2769
+    },
+    {
+      "id": "q02",
+      "type": "exact",
+      "question": "tractor hire charge per hour",
+      "setup": "FAISS",
+      "retrieved": [
+        "state_6",
+        "state_5",
+        "central_0_4"
+      ],
+      "expected": [
+        "state_6"
+      ],
+      "hit_1": true,
+      "hit_3": true,
+      "total_ms": 2902,
+      "answer": "The hire charge for a tractor is Rs. 265 per hour [state_6].",
+      "written_by": "gpt-4o-mini",
+      "term_recall": 1.0,
+      "grounded": true,
+      "warnings": [],
+      "generation_ms": 2260
+    },
+    {
+      "id": "q02",
+      "type": "exact",
+      "question": "tractor hire charge per hour",
+      "setup": "Graph",
+      "retrieved": [
+        "state_4",
+        "state_5",
+        "state_6"
+      ],
+      "expected": [
+        "state_6"
+      ],
+      "hit_1": false,
+      "hit_3": true,
+      "total_ms": 4377,
+      "answer": "The CONTEXT does not state the tractor hire charge per hour.",
+      "written_by": "gpt-4o-mini",
+      "term_recall": 0.0,
+      "grounded": false,
+      "warnings": [
+        "The answer has no citation, so check it yourself."
+      ],
+      "generation_ms": 4250
+    },
+    {
+      "id": "q02",
+      "type": "exact",
+      "question": "tractor hire charge per hour",
+      "setup": "BM25",
+      "retrieved": [
+        "state_6",
+        "state_5",
+        "state_10"
+      ],
+      "expected": [
+        "state_6"
+      ],
+      "hit_1": true,
+      "hit_3": true,
+      "total_ms": 2105,
+      "answer": "The hire charge for a tractor is Rs. 265 per hour [state_6].",
+      "written_by": "gpt-4o-mini",
+      "term_recall": 1.0,
+      "grounded": true,
+      "warnings": [],
+      "generation_ms": 2094
+    },
+    {
+      "id": "q02",
+      "type": "exact",
+      "question": "tractor hire charge per hour",
+      "setup": "Hybrid",
+      "retrieved": [
+        "state_6",
+        "state_5",
+        "state_10"
+      ],
+      "expected": [
+        "state_6"
+      ],
+      "hit_1": true,
+      "hit_3": true,
+      "total_ms": 3312,
+      "answer": "The hire charge for a tractor is Rs. 265 per hour (with diesel) [state_6].",
+      "written_by": "gpt-4o-mini",
+      "term_recall": 1.0,
+      "grounded": true,
+      "warnings": [],
+      "generation_ms": 2665
+    },
+    {
+      "id": "q02",
+      "type": "exact",
+      "question": "tractor hire charge per hour",
+      "setup": "Hybrid + BM25",
+      "retrieved": [
+        "state_6",
+        "state_5",
+        "state_10"
+      ],
+      "expected": [
+        "state_6"
+      ],
+      "hit_1": true,
+      "hit_3": true,
+      "total_ms": 3369,
+      "answer": "The hire charge for a tractor is Rs. 265 per hour [state_6].",
+      "written_by": "gpt-4o-mini",
+      "term_recall": 1.0,
+      "grounded": true,
+      "warnings": [],
+      "generation_ms": 2322
+    },
+    {
+      "id": "q03",
+      "type": "exact",
+      "question": "NFSM transplanter subsidy",
+      "setup": "FAISS",
+      "retrieved": [
+        "state_4",
+        "state_7",
+        "state_1"
+      ],
+      "expected": [
+        "state_4"
+      ],
+      "hit_1": true,
+      "hit_3": true,
+      "total_ms": 2937,
+      "answer": "The subsidy for the distribution of the transplanter under the NFSM is Rs.70,000 or 50% cost, whichever is less [state_4].",
+      "written_by": "gpt-4o-mini",
+      "term_recall": 1.0,
+      "grounded": true,
+      "warnings": [],
+      "generation_ms": 2360
+    },
+    {
+      "id": "q03",
+      "type": "exact",
+      "question": "NFSM transplanter subsidy",
+      "setup": "Graph",
+      "retrieved": [
+        "state_4",
+        "state_7"
+      ],
+      "expected": [
+        "state_4"
+      ],
+      "hit_1": true,
+      "hit_3": true,
+      "total_ms": 2945,
+      "answer": "The subsidy for the NFSM transplanter is Rs.70,000/- or 50% cost, whichever is less [state_4].",
+      "written_by": "gpt-4o-mini",
+      "term_recall": 1.0,
+      "grounded": true,
+      "warnings": [],
+      "generation_ms": 2848
+    },
+    {
+      "id": "q03",
+      "type": "exact",
+      "question": "NFSM transplanter subsidy",
+      "setup": "BM25",
+      "retrieved": [
+        "state_4",
+        "state_5",
+        "state_1"
+      ],
+      "expected": [
+        "state_4"
+      ],
+      "hit_1": true,
+      "hit_3": true,
+      "total_ms": 2305,
+      "answer": "The subsidy for the distribution of a transplanter under the National Food Security Mission Rice scheme is Rs. 70,000/- or 50% cost whichever is less [state_4].",
+      "written_by": "gpt-4o-mini",
+      "term_recall": 1.0,
+      "grounded": true,
+      "warnings": [],
+      "generation_ms": 2295
+    },
+    {
+      "id": "q03",
+      "type": "exact",
+      "question": "NFSM transplanter subsidy",
+      "setup": "Hybrid",
+      "retrieved": [
+        "state_4",
+        "state_7",
+        "state_1"
+      ],
+      "expected": [
+        "state_4"
+      ],
+      "hit_1": true,
+      "hit_3": true,
+      "total_ms": 2749,
+      "answer": "The NFSM provides a distribution of transplanters at Rs.70,000/- or 50% cost whichever is less [state_4].",
+      "written_by": "gpt-4o-mini",
+      "term_recall": 1.0,
+      "grounded": true,
+      "warnings": [],
+      "generation_ms": 2168
+    },
+    {
+      "id": "q03",
+      "type": "exact",
+      "question": "NFSM transplanter subsidy",
+      "setup": "Hybrid + BM25",
+      "retrieved": [
+        "state_4",
+        "state_7",
+        "state_1"
+      ],
+      "expected": [
+        "state_4"
+      ],
+      "hit_1": true,
+      "hit_3": true,
+      "total_ms": 3691,
+      "answer": "The NFSM transplanter subsidy is provided at Rs.70,000/- or 50% cost whichever is less [state_4].",
+      "written_by": "gpt-4o-mini",
+      "term_recall": 1.0,
+      "grounded": true,
+      "warnings": [],
+      "generation_ms": 2285
+    },
+    {
+      "id": "q04",
+      "type": "exact",
+      "question": "KCC minimum credit limit",
+      "setup": "FAISS",
+      "retrieved": [
+        "central_0_3",
+        "central_0",
+        "central_0_1"
+      ],
+      "expected": [
+        "central_0_3"
+      ],
+      "hit_1": true,
+      "hit_3": true,
+      "total_ms": 2780,
+      "answer": "The KCC minimum credit limit is Rs. 3000/-. [central_0_3]",
+      "written_by": "gpt-4o-mini",
+      "term_recall": 1.0,
+      "grounded": true,
+      "warnings": [],
+      "generation_ms": 2272
+    },
+    {
+      "id": "q04",
+      "type": "exact",
+      "question": "KCC minimum credit limit",
+      "setup": "Graph",
+      "retrieved": [
+        "central_0",
+        "central_0_3",
+        "central_3"
+      ],
+      "expected": [
+        "central_0_3"
+      ],
+      "hit_1": false,
+      "hit_3": true,
+      "total_ms": 2537,
+      "answer": "The CONTEXT does not state the minimum credit limit for the Kisan Credit Card Scheme (KCCS).",
+      "written_by": "gpt-4o-mini",
+      "term_recall": 0.0,
+      "grounded": false,
+      "warnings": [
+        "The answer has no citation, so check it yourself."
+      ],
+      "generation_ms": 2424
+    },
+    {
+      "id": "q04",
+      "type": "exact",
+      "question": "KCC minimum credit limit",
+      "setup": "BM25",
+      "retrieved": [
+        "central_0_3",
+        "central_0",
+        "central_3"
+      ],
+      "expected": [
+        "central_0_3"
+      ],
+      "hit_1": true,
+      "hit_3": true,
+      "total_ms": 2202,
+      "answer": "The minimum credit limit for the Kisan Credit Card Scheme (KCCS) is Rs. 3000/- [central_0_3].",
+      "written_by": "gpt-4o-mini",
+      "term_recall": 1.0,
+      "grounded": true,
+      "warnings": [],
+      "generation_ms": 2193
+    },
+    {
+      "id": "q04",
+      "type": "exact",
+      "question": "KCC minimum credit limit",
+      "setup": "Hybrid",
+      "retrieved": [
+        "central_0_3",
+        "central_0",
+        "central_3"
+      ],
+      "expected": [
+        "central_0_3"
+      ],
+      "hit_1": true,
+      "hit_3": true,
+      "total_ms": 2685,
+      "answer": "The minimum credit limit for the Kisan Credit Card Scheme (KCC) is Rs. 3000/-. [central_0_3]",
+      "written_by": "gpt-4o-mini",
+      "term_recall": 1.0,
+      "grounded": true,
+      "warnings": [],
+      "generation_ms": 2173
+    },
+    {
+      "id": "q04",
+      "type": "exact",
+      "question": "KCC minimum credit limit",
+      "setup": "Hybrid + BM25",
+      "retrieved": [
+        "central_0_3",
+        "central_0",
+        "central_3"
+      ],
+      "expected": [
+        "central_0_3"
+      ],
+      "hit_1": true,
+      "hit_3": true,
+      "total_ms": 3066,
+      "answer": "The minimum credit limit for the Kisan Credit Card Scheme (KCCS) is Rs. 3000/-. [central_0_3]",
+      "written_by": "gpt-4o-mini",
+      "term_recall": 1.0,
+      "grounded": true,
+      "warnings": [],
+      "generation_ms": 2508
+    },
+    {
+      "id": "q05",
+      "type": "exact",
+      "question": "minimum support price of common paddy in 2010-11",
+      "setup": "FAISS",
+      "retrieved": [
+        "central_3",
+        "state_1",
+        "state_4"
+      ],
+      "expected": [
+        "central_3"
+      ],
+      "hit_1": true,
+      "hit_3": true,
+      "total_ms": 2896,
+      "answer": "The minimum support price of common paddy in 2010-11 was ₹1000 [central_3].",
+      "written_by": "gpt-4o-mini",
+      "term_recall": 1.0,
+      "grounded": true,
+      "warnings": [],
+      "generation_ms": 2211
+    },
+    {
+      "id": "q05",
+      "type": "exact",
+      "question": "minimum support price of common paddy in 2010-11",
+      "setup": "Graph",
+      "retrieved": [
+        "central_3",
+        "state_1"
+      ],
+      "expected": [
+        "central_3"
+      ],
+      "hit_1": true,
+      "hit_3": true,
+      "total_ms": 2275,
+      "answer": "The source does not state the minimum support price of common paddy in 2010-11.",
+      "written_by": "gpt-4o-mini",
+      "term_recall": 0.0,
+      "grounded": false,
+      "warnings": [
+        "The answer has no citation, so check it yourself."
+      ],
+      "generation_ms": 2163
+    },
+    {
+      "id": "q05",
+      "type": "exact",
+      "question": "minimum support price of common paddy in 2010-11",
+      "setup": "BM25",
+      "retrieved": [
+        "central_3",
+        "central_0_3",
+        "state_1"
+      ],
+      "expected": [
+        "central_3"
+      ],
+      "hit_1": true,
+      "hit_3": true,
+      "total_ms": 2329,
+      "answer": "The minimum support price of common paddy in 2010-11 was Rs. 1000 [central_3].",
+      "written_by": "gpt-4o-mini",
+      "term_recall": 1.0,
+      "grounded": true,
+      "warnings": [],
+      "generation_ms": 2314
+    },
+    {
+      "id": "q05",
+      "type": "exact",
+      "question": "minimum support price of common paddy in 2010-11",
+      "setup": "Hybrid",
+      "retrieved": [
+        "central_3",
+        "state_1",
+        "state_0"
+      ],
+      "expected": [
+        "central_3"
+      ],
+      "hit_1": true,
+      "hit_3": true,
+      "total_ms": 3452,
+      "answer": "The minimum support price of common paddy in 2010-11 was Rs. 1000 [central_3].",
+      "written_by": "gpt-4o-mini",
+      "term_recall": 1.0,
+      "grounded": true,
+      "warnings": [],
+      "generation_ms": 2763
+    },
+    {
+      "id": "q05",
+      "type": "exact",
+      "question": "minimum support price of common paddy in 2010-11",
+      "setup": "Hybrid + BM25",
+      "retrieved": [
+        "central_3",
+        "state_1",
+        "state_0"
+      ],
+      "expected": [
+        "central_3"
+      ],
+      "hit_1": true,
+      "hit_3": true,
+      "total_ms": 3131,
+      "answer": "The minimum support price of common paddy in 2010-11 was Rs. 1000 [central_3].",
+      "written_by": "gpt-4o-mini",
+      "term_recall": 1.0,
+      "grounded": true,
+      "warnings": [],
+      "generation_ms": 2207
+    },
+    {
+      "id": "q06",
+      "type": "exact",
+      "question": "storage bin subsidy for 20 quintal",
+      "setup": "FAISS",
+      "retrieved": [
+        "state_3",
+        "state_6",
+        "state_4"
+      ],
+      "expected": [
+        "state_3"
+      ],
+      "hit_1": true,
+      "hit_3": true,
+      "total_ms": 3686,
+      "answer": "The subsidy amount for a 20 quintal storage bin is Rs.2000/- or 25% cost of the bin, whichever is less. Additionally, it can also be Rs.3000/- for a 20 quintal bin or 33% cost of the bin, whichever is less [state_3].",
+      "written_by": "gpt-4o-mini",
+      "term_recall": 1.0,
+      "grounded": true,
+      "warnings": [],
+      "generation_ms": 2880
+    },
+    {
+      "id": "q06",
+      "type": "exact",
+      "question": "storage bin subsidy for 20 quintal",
+      "setup": "Graph",
+      "retrieved": [
+        "state_3",
+        "state_7"
+      ],
+      "expected": [
+        "state_3"
+      ],
+      "hit_1": true,
+      "hit_3": true,
+      "total_ms": 2688,
+      "answer": "The subsidy for a 20 quintal storage bin is Rs.3000/- or 33% cost of the bin, whichever is less [state_3].",
+      "written_by": "gpt-4o-mini",
+      "term_recall": 1.0,
+      "grounded": true,
+      "warnings": [],
+      "generation_ms": 2571
+    },
+    {
+      "id": "q06",
+      "type": "exact",
+      "question": "storage bin subsidy for 20 quintal",
+      "setup": "BM25",
+      "retrieved": [
+        "state_3",
+        "state_9",
+        "central_1"
+      ],
+      "expected": [
+        "state_3"
+      ],
+      "hit_1": true,
+      "hit_3": true,
+      "total_ms": 3384,
+      "answer": "For a 20 quintal storage bin, the subsidy is either Rs.3000 for the bin or 33% cost of the bin, whichever is less. Alternatively, there is another option of Rs.2000 for the bin or 25% cost of the bin, whichever is less [state_3].",
+      "written_by": "gpt-4o-mini",
+      "term_recall": 1.0,
+      "grounded": true,
+      "warnings": [],
+      "generation_ms": 3370
+    },
+    {
+      "id": "q06",
+      "type": "exact",
+      "question": "storage bin subsidy for 20 quintal",
+      "setup": "Hybrid",
+      "retrieved": [
+        "state_3",
+        "state_7",
+        "state_6"
+      ],
+      "expected": [
+        "state_3"
+      ],
+      "hit_1": true,
+      "hit_3": true,
+      "total_ms": 3310,
+      "answer": "The subsidy for a 20 quintal storage bin is Rs.2000/- or 25% cost of the bin, whichever is less. Additionally, farmers can also pay Rs.3000/- for the bin, or 33% cost of the bin, whichever is less [state_3].",
+      "written_by": "gpt-4o-mini",
+      "term_recall": 1.0,
+      "grounded": true,
+      "warnings": [],
+      "generation_ms": 2500
+    },
+    {
+      "id": "q06",
+      "type": "exact",
+      "question": "storage bin subsidy for 20 quintal",
+      "setup": "Hybrid + BM25",
+      "retrieved": [
+        "state_3",
+        "state_7",
+        "state_6"
+      ],
+      "expected": [
+        "state_3"
+      ],
+      "hit_1": true,
+      "hit_3": true,
+      "total_ms": 4315,
+      "answer": "For a 20 quintal storage bin, the subsidy options are as follows:\n\n1. Rs. 3000 for a 20 qtl bin or 33% cost of the bin.\n2. Rs. 2000 for a 20 qtl bin or 25% cost of the bin [state_3].",
+      "written_by": "gpt-4o-mini",
+      "term_recall": 1.0,
+      "grounded": true,
+      "warnings": [],
+      "generation_ms": 2726
+    },
+    {
+      "id": "q07",
+      "type": "exact",
+      "question": "IAMWARM SRI demonstration subsidy",
+      "setup": "FAISS",
+      "retrieved": [
+        "state_2",
+        "state_10",
+        "state_1"
+      ],
+      "expected": [
+        "state_2"
+      ],
+      "hit_1": true,
+      "hit_3": true,
+      "total_ms": 2919,
+      "answer": "The IAMWARM SRI demonstration offers a subsidy of 100% for 1 hectare or Rs. 6,000, whichever is less [state_2].",
+      "written_by": "gpt-4o-mini",
+      "term_recall": 1.0,
+      "grounded": true,
+      "warnings": [],
+      "generation_ms": 2273
+    },
+    {
+      "id": "q07",
+      "type": "exact",
+      "question": "IAMWARM SRI demonstration subsidy",
+      "setup": "Graph",
+      "retrieved": [
+        "state_10",
+        "state_2",
+        "state_1"
+      ],
+      "expected": [
+        "state_2"
+      ],
+      "hit_1": false,
+      "hit_3": true,
+      "total_ms": 2317,
+      "answer": "The IAMWARM scheme offers a 100% subsidy for Paddy SRI demonstration for 1 hectare, or Rs. 6,000, whichever is less [state_2].",
+      "written_by": "gpt-4o-mini",
+      "term_recall": 1.0,
+      "grounded": true,
+      "warnings": [],
+      "generation_ms": 2204
+    },
+    {
+      "id": "q07",
+      "type": "exact",
+      "question": "IAMWARM SRI demonstration subsidy",
+      "setup": "BM25",
+      "retrieved": [
+        "state_2",
+        "state_10",
+        "state_1"
+      ],
+      "expected": [
+        "state_2"
+      ],
+      "hit_1": true,
+      "hit_3": true,
+      "total_ms": 5051,
+      "answer": "The IAMWARM scheme provides a demonstration subsidy for Paddy SRI. Farmers receive either a 100% subsidy or Rs. 6,000/- for 1 hectare [state_2].",
+      "written_by": "gpt-4o-mini",
+      "term_recall": 1.0,
+      "grounded": true,
+      "warnings": [],
+      "generation_ms": 5037
+    },
+    {
+      "id": "q07",
+      "type": "exact",
+      "question": "IAMWARM SRI demonstration subsidy",
+      "setup": "Hybrid",
+      "retrieved": [
+        "state_2",
+        "state_4",
+        "state_1"
+      ],
+      "expected": [
+        "state_2"
+      ],
+      "hit_1": true,
+      "hit_3": true,
+      "total_ms": 3032,
+      "answer": "The IAMWARM scheme offers a 100% subsidy for a Paddy SRI demonstration of 1 hectare or Rs. 6,000/-, whichever is less [state_2].",
+      "written_by": "gpt-4o-mini",
+      "term_recall": 1.0,
+      "grounded": true,
+      "warnings": [],
+      "generation_ms": 2383
+    },
+    {
+      "id": "q07",
+      "type": "exact",
+      "question": "IAMWARM SRI demonstration subsidy",
+      "setup": "Hybrid + BM25",
+      "retrieved": [
+        "state_2",
+        "state_4",
+        "state_1"
+      ],
+      "expected": [
+        "state_2"
+      ],
+      "hit_1": true,
+      "hit_3": true,
+      "total_ms": 2827,
+      "answer": "The IAMWARM SRI demonstration has a 100% subsidy for 1 ha or Rs. 6,000/-, whichever is less [state_2].",
+      "written_by": "gpt-4o-mini",
+      "term_recall": 1.0,
+      "grounded": true,
+      "warnings": [],
+      "generation_ms": 2268
+    },
+    {
+      "id": "q08",
+      "type": "relation",
+      "question": "Who do I contact for pumpset replacement?",
+      "setup": "FAISS",
+      "retrieved": [
+        "state_9",
+        "state_6",
+        "state_5"
+      ],
+      "expected": [
+        "state_9"
+      ],
+      "hit_1": true,
+      "hit_3": true,
+      "total_ms": 3322,
+      "answer": "You can contact the following officers for pumpset replacement:\n\n1. Assistant Executive Engineer, AED in the Revenue Division\n2. Executive Engineer, AED in the District\n3. Superintending Engineer, AED in the Region\n4. Chief Engineer, Agricultural Engineering Department, Nandanam, Chennai-35. Phone 2435 2686, 2435 2622 [state_9].",
+      "written_by": "gpt-4o-mini",
+      "term_recall": 1.0,
+      "grounded": true,
+      "warnings": [],
+      "generation_ms": 2741
+    },
+    {
+      "id": "q08",
+      "type": "relation",
+      "question": "Who do I contact for pumpset replacement?",
+      "setup": "Graph",
+      "retrieved": [
+        "state_9"
+      ],
+      "expected": [
+        "state_9"
+      ],
+      "hit_1": true,
+      "hit_3": true,
+      "total_ms": 2680,
+      "answer": "You can contact the following officers for pumpset replacement:\n\n1. Assistant Executive Engineer\n2. Chief Engineer\n3. Executive Engineer\n4. Superintending Engineer [state_9].",
+      "written_by": "gpt-4o-mini",
+      "term_recall": 1.0,
+      "grounded": true,
+      "warnings": [],
+      "generation_ms": 2580
+    },
+    {
+      "id": "q08",
+      "type": "relation",
+      "question": "Who do I contact for pumpset replacement?",
+      "setup": "BM25",
+      "retrieved": [
+        "state_9"
+      ],
+      "expected": [
+        "state_9"
+      ],
+      "hit_1": true,
+      "hit_3": true,
+      "total_ms": 2879,
+      "answer": "You can contact the following officers for pumpset replacement:\n\n1. Assistant Executive Engineer, AED in the Revenue Division\n2. Executive Engineer, AED in the District\n3. Superintending Engineer, AED in the Region\n4. Chief Engineer, Agricultural Engineering Department, Nandanam, Chennai-35. Phone: 2435 2686, 2435 2622 [state_9].",
+      "written_by": "gpt-4o-mini",
+      "term_recall": 1.0,
+      "grounded": true,
+      "warnings": [],
+      "generation_ms": 2868
+    },
+    {
+      "id": "q08",
+      "type": "relation",
+      "question": "Who do I contact for pumpset replacement?",
+      "setup": "Hybrid",
+      "retrieved": [
+        "state_9",
+        "state_6",
+        "state_5"
+      ],
+      "expected": [
+        "state_9"
+      ],
+      "hit_1": true,
+      "hit_3": true,
+      "total_ms": 3416,
+      "answer": "You can contact the following officers for pumpset replacement:\n\n1. Assistant Executive Engineer, AED in the Revenue Division.\n2. Executive Engineer, AED in the District.\n3. Superintending Engineer, AED in the Region.\n4. Chief Engineer, Agricultural Engineering Department, Nandanam, Chennai-35. Phone: 2435 2686, 2435 2622 [state_9].",
+      "written_by": "gpt-4o-mini",
+      "term_recall": 1.0,
+      "grounded": true,
+      "warnings": [],
+      "generation_ms": 2830
+    },
+    {
+      "id": "q08",
+      "type": "relation",
+      "question": "Who do I contact for pumpset replacement?",
+      "setup": "Hybrid + BM25",
+      "retrieved": [
+        "state_9",
+        "state_6",
+        "state_5"
+      ],
+      "expected": [
+        "state_9"
+      ],
+      "hit_1": true,
+      "hit_3": true,
+      "total_ms": 4025,
+      "answer": "You can contact the following officers for pumpset replacement:\n\n1. Assistant Executive Engineer, AED in the Revenue Division.\n2. Executive Engineer, AED in the District.\n3. Superintending Engineer, AED in the Region.\n4. Chief Engineer, Agricultural Engineering Department, Nandanam, Chennai-35. \n   Phone: 2435 2686, 2435 2622 [state_9].",
+      "written_by": "gpt-4o-mini",
+      "term_recall": 1.0,
+      "grounded": true,
+      "warnings": [],
+      "generation_ms": 3409
+    },
+    {
+      "id": "q09",
+      "type": "relation",
+      "question": "pumpset below 5 HP subsidy for SC/ST farmers",
+      "setup": "FAISS",
+      "retrieved": [
+        "state_9",
+        "state_5",
+        "state_1"
+      ],
+      "expected": [
+        "state_9"
+      ],
+      "hit_1": true,
+      "hit_3": true,
+      "total_ms": 3912,
+      "answer": "For pumpsets below 5 HP, the subsidy for SC/ST farmers is Rs.3500 or 50% of the cost of the pump set, whichever is less [state_9].",
+      "written_by": "gpt-4o-mini",
+      "term_recall": 1.0,
+      "grounded": true,
+      "warnings": [],
+      "generation_ms": 3195
+    },
+    {
+      "id": "q09",
+      "type": "relation",
+      "question": "pumpset below 5 HP subsidy for SC/ST farmers",
+      "setup": "Graph",
+      "retrieved": [
+        "state_9"
+      ],
+      "expected": [
+        "state_9"
+      ],
+      "hit_1": true,
+      "hit_3": true,
+      "total_ms": 4552,
+      "answer": "For pumpsets below 5 HP, SC/ST farmers receive a subsidy of Rs.3500 or 50% of the cost of the pump set, whichever is less [state_9].",
+      "written_by": "gpt-4o-mini",
+      "term_recall": 1.0,
+      "grounded": true,
+      "warnings": [],
+      "generation_ms": 4455
+    },
+    {
+      "id": "q09",
+      "type": "relation",
+      "question": "pumpset below 5 HP subsidy for SC/ST farmers",
+      "setup": "BM25",
+      "retrieved": [
+        "state_9",
+        "state_1",
+        "state_8"
+      ],
+      "expected": [
+        "state_9"
+      ],
+      "hit_1": true,
+      "hit_3": true,
+      "total_ms": 2817,
+      "answer": "For pumpsets below 5 HP, SC/ST farmers receive a subsidy of Rs.3500 or 50% of the cost of the pump set, whichever is less [state_9].",
+      "written_by": "gpt-4o-mini",
+      "term_recall": 1.0,
+      "grounded": true,
+      "warnings": [],
+      "generation_ms": 2799
+    },
+    {
+      "id": "q09",
+      "type": "relation",
+      "question": "pumpset below 5 HP subsidy for SC/ST farmers",
+      "setup": "Hybrid",
+      "retrieved": [
+        "state_9",
+        "state_1",
+        "state_6"
+      ],
+      "expected": [
+        "state_9"
+      ],
+      "hit_1": true,
+      "hit_3": true,
+      "total_ms": 3705,
+      "answer": "For pumpsets below 5 HP, the subsidy for SC/ST farmers is Rs.3500 or 50% of the cost of the pump set, whichever is less [state_9].",
+      "written_by": "gpt-4o-mini",
+      "term_recall": 1.0,
+      "grounded": true,
+      "warnings": [],
+      "generation_ms": 2983
+    },
+    {
+      "id": "q09",
+      "type": "relation",
+      "question": "pumpset below 5 HP subsidy for SC/ST farmers",
+      "setup": "Hybrid + BM25",
+      "retrieved": [
+        "state_9",
+        "state_1",
+        "state_6"
+      ],
+      "expected": [
+        "state_9"
+      ],
+      "hit_1": true,
+      "hit_3": true,
+      "total_ms": 3557,
+      "answer": "The subsidy for pumpsets below 5 HP for SC/ST farmers is Rs.3500 or 50% of the cost of the pump set, whichever is less [state_9].",
+      "written_by": "gpt-4o-mini",
+      "term_recall": 1.0,
+      "grounded": true,
+      "warnings": [],
+      "generation_ms": 2445
+    },
+    {
+      "id": "q10",
+      "type": "relation",
+      "question": "Which officer helps with the seed village scheme?",
+      "setup": "FAISS",
+      "retrieved": [
+        "state_3",
+        "state_0",
+        "state_1"
+      ],
+      "expected": [
+        "state_3"
+      ],
+      "hit_1": true,
+      "hit_3": true,
+      "total_ms": 3525,
+      "answer": "The officers who help with the Seed Village Scheme are:\n\n- Assistant Agricultural officer at the Village Level\n- Assistant Seed Officer / Deputy Agricultural Officer / Agricultural Officer at the Block Level\n- The Assistant Director of Agriculture at the Block Level\n- The Joint Director of Agriculture at the District Level [state_3].",
+      "written_by": "gpt-4o-mini",
+      "term_recall": 1.0,
+      "grounded": true,
+      "warnings": [],
+      "generation_ms": 2747
+    },
+    {
+      "id": "q10",
+      "type": "relation",
+      "question": "Which officer helps with the seed village scheme?",
+      "setup": "Graph",
+      "retrieved": [
+        "state_3",
+        "state_0",
+        "state_1"
+      ],
+      "expected": [
+        "state_3"
+      ],
+      "hit_1": true,
+      "hit_3": true,
+      "total_ms": 2520,
+      "answer": "The officers who help with the Seed Village Scheme are:\n\n1. Agricultural Officer\n2. Assistant Agricultural Officer\n3. Assistant Director of Agriculture\n4. Assistant Seed Officer\n5. Deputy Agricultural Officer\n6. Joint Director of Agriculture [state_3].",
+      "written_by": "gpt-4o-mini",
+      "term_recall": 1.0,
+      "grounded": true,
+      "warnings": [],
+      "generation_ms": 2401
+    },
+    {
+      "id": "q10",
+      "type": "relation",
+      "question": "Which officer helps with the seed village scheme?",
+      "setup": "BM25",
+      "retrieved": [
+        "state_11",
+        "state_3",
+        "state_1"
+      ],
+      "expected": [
+        "state_3"
+      ],
+      "hit_1": false,
+      "hit_3": true,
+      "total_ms": 2733,
+      "answer": "The officers who help with the Seed Village Scheme are:\n\n- Assistant Agricultural officer at the Village Level\n- Assistant seed officer / Deputy Agricultural Officer / Agricultural Officer at the Block Level\n- The Assistant Director of Agriculture at the Block Level\n- The Joint Director of Agriculture at the District Level [state_3].",
+      "written_by": "gpt-4o-mini",
+      "term_recall": 1.0,
+      "grounded": true,
+      "warnings": [],
+      "generation_ms": 2713
+    },
+    {
+      "id": "q10",
+      "type": "relation",
+      "question": "Which officer helps with the seed village scheme?",
+      "setup": "Hybrid",
+      "retrieved": [
+        "state_4",
+        "state_3",
+        "state_1"
+      ],
+      "expected": [
+        "state_3"
+      ],
+      "hit_1": false,
+      "hit_3": true,
+      "total_ms": 3485,
+      "answer": "The officers who help with the Seed Village Scheme are:\n\n- Assistant Agricultural officer at the Village Level\n- Assistant Seed Officer / Deputy Agricultural Officer / Agricultural Officer at the Block Level\n- The Assistant Director of Agriculture at the Block Level\n- The Joint Director of Agriculture at the District Level [state_3].",
+      "written_by": "gpt-4o-mini",
+      "term_recall": 1.0,
+      "grounded": true,
+      "warnings": [],
+      "generation_ms": 2702
+    },
+    {
+      "id": "q10",
+      "type": "relation",
+      "question": "Which officer helps with the seed village scheme?",
+      "setup": "Hybrid + BM25",
+      "retrieved": [
+        "state_4",
+        "state_3",
+        "state_1"
+      ],
+      "expected": [
+        "state_3"
+      ],
+      "hit_1": false,
+      "hit_3": true,
+      "total_ms": 3683,
+      "answer": "The officers who help with the Seed Village Scheme are:\n\n- Assistant Agricultural officer at the Village Level\n- Assistant Seed Officer / Deputy Agricultural Officer / Agricultural Officer at the Block Level\n- The Assistant Director of Agriculture at the Block Level\n- The Joint Director of Agriculture at the District Level [state_3].",
+      "written_by": "gpt-4o-mini",
+      "term_recall": 1.0,
+      "grounded": true,
+      "warnings": [],
+      "generation_ms": 2844
+    },
+    {
+      "id": "q11",
+      "type": "paraphrase",
+      "question": "money help when rain destroys my crop",
+      "setup": "FAISS",
+      "retrieved": [
+        "central_0_1",
+        "central_0_2",
+        "state_1"
+      ],
+      "expected": [
+        "central_4"
+      ],
+      "hit_1": false,
+      "hit_3": false,
+      "total_ms": 2978,
+      "answer": "The CONTEXT does not specify any scheme for financial assistance when rain destroys crops.",
+      "written_by": "gpt-4o-mini",
+      "term_recall": 0.0,
+      "grounded": false,
+      "warnings": [
+        "The answer has no citation, so check it yourself."
+      ],
+      "generation_ms": 2170
+    },
+    {
+      "id": "q11",
+      "type": "paraphrase",
+      "question": "money help when rain destroys my crop",
+      "setup": "Graph",
+      "retrieved": [
+        "state_1",
+        "central_0_1",
+        "state_8"
+      ],
+      "expected": [
+        "central_4"
+      ],
+      "hit_1": false,
+      "hit_3": false,
+      "total_ms": 2751,
+      "answer": "The CONTEXT does not mention any specific scheme that provides money help when rain destroys crops. It focuses on different agricultural schemes in Tamil Nadu but does not include details about relief for crop damage due to rain.",
+      "written_by": "gpt-4o-mini",
+      "term_recall": 0.0,
+      "grounded": false,
+      "warnings": [
+        "The answer has no citation, so check it yourself."
+      ],
+      "generation_ms": 2642
+    },
+    {
+      "id": "q11",
+      "type": "paraphrase",
+      "question": "money help when rain destroys my crop",
+      "setup": "BM25",
+      "retrieved": [
+        "state_8",
+        "state_11",
+        "central_0_2"
+      ],
+      "expected": [
+        "central_4"
+      ],
+      "hit_1": false,
+      "hit_3": false,
+      "total_ms": 2321,
+      "answer": "The CONTEXT does not provide information on financial assistance for crop destruction due to rain.",
+      "written_by": "gpt-4o-mini",
+      "term_recall": 0.0,
+      "grounded": false,
+      "warnings": [
+        "The answer has no citation, so check it yourself."
+      ],
+      "generation_ms": 2303
+    },
+    {
+      "id": "q11",
+      "type": "paraphrase",
+      "question": "money help when rain destroys my crop",
+      "setup": "Hybrid",
+      "retrieved": [
+        "state_1",
+        "state_8",
+        "central_0_1"
+      ],
+      "expected": [
+        "central_4"
+      ],
+      "hit_1": false,
+      "hit_3": false,
+      "total_ms": 3020,
+      "answer": "The CONTEXT does not state any specific scheme for financial assistance when rain destroys crops.",
+      "written_by": "gpt-4o-mini",
+      "term_recall": 0.0,
+      "grounded": false,
+      "warnings": [
+        "The answer has no citation, so check it yourself."
+      ],
+      "generation_ms": 2207
+    },
+    {
+      "id": "q11",
+      "type": "paraphrase",
+      "question": "money help when rain destroys my crop",
+      "setup": "Hybrid + BM25",
+      "retrieved": [
+        "state_1",
+        "state_8",
+        "central_0_1"
+      ],
+      "expected": [
+        "central_4"
+      ],
+      "hit_1": false,
+      "hit_3": false,
+      "total_ms": 3265,
+      "answer": "The context does not provide specific details about financial assistance for crop destruction due to rain.",
+      "written_by": "gpt-4o-mini",
+      "term_recall": 0.0,
+      "grounded": false,
+      "warnings": [
+        "The answer has no citation, so check it yourself."
+      ],
+      "generation_ms": 2253
+    },
+    {
+      "id": "q12",
+      "type": "paraphrase",
+      "question": "free weeding tools for women",
+      "setup": "FAISS",
+      "retrieved": [
+        "state_11",
+        "state_3",
+        "state_10"
+      ],
+      "expected": [
+        "state_11"
+      ],
+      "hit_1": true,
+      "hit_3": true,
+      "total_ms": 3360,
+      "answer": "The scheme provides the supply of 5 Conoweeders and one Marker at free of cost to 3000 Women Self Help Groups in Tamil Nadu. This is for custom hiring to ensure easy accessibility of implements. The scheme is applicable to all districts except Chennai and The Nilgiris [state_11].",
+      "written_by": "gpt-4o-mini",
+      "term_recall": 1.0,
+      "grounded": true,
+      "warnings": [],
+      "generation_ms": 2748
+    },
+    {
+      "id": "q12",
+      "type": "paraphrase",
+      "question": "free weeding tools for women",
+      "setup": "Graph",
+      "retrieved": [
+        "state_11"
+      ],
+      "expected": [
+        "state_11"
+      ],
+      "hit_1": true,
+      "hit_3": true,
+      "total_ms": 3089,
+      "answer": "The scheme offers free supply of 5 Conoweeders and one Marker to 3000 Women Self Help Groups at Rs. 7400/- per women group. This is for custom hiring to ensure easy accessibility of implements. It targets paddy crops and applies to all districts of Tamil Nadu except Chennai and The Nilgiris [state_11].",
+      "written_by": "gpt-4o-mini",
+      "term_recall": 1.0,
+      "grounded": true,
+      "warnings": [],
+      "generation_ms": 2988
+    },
+    {
+      "id": "q12",
+      "type": "paraphrase",
+      "question": "free weeding tools for women",
+      "setup": "BM25",
+      "retrieved": [
+        "state_11",
+        "central_1",
+        "state_0"
+      ],
+      "expected": [
+        "state_11"
+      ],
+      "hit_1": true,
+      "hit_3": true,
+      "total_ms": 2779,
+      "answer": "The scheme provides 5 Conoweeders and one Marker at a cost of Rs.7400/- per women group, supplied free of cost for custom hiring. This is for 3000 TANWABE / SHG Women Groups in all districts except Chennai and The Nilgiris [state_11].",
+      "written_by": "gpt-4o-mini",
+      "term_recall": 1.0,
+      "grounded": true,
+      "warnings": [],
+      "generation_ms": 2760
+    },
+    {
+      "id": "q12",
+      "type": "paraphrase",
+      "question": "free weeding tools for women",
+      "setup": "Hybrid",
+      "retrieved": [
+        "state_11",
+        "state_0",
+        "state_1"
+      ],
+      "expected": [
+        "state_11"
+      ],
+      "hit_1": true,
+      "hit_3": true,
+      "total_ms": 3616,
+      "answer": "The scheme provides free supply of 5 Conoweeders and one Marker to 3000 Women Self Help Groups at a cost of Rs. 7400 per group. This is for custom hiring to ensure easy accessibility of implements. However, this is applicable to all districts except Chennai and The Nilgiris [state_11].",
+      "written_by": "gpt-4o-mini",
+      "term_recall": 1.0,
+      "grounded": true,
+      "warnings": [],
+      "generation_ms": 2999
+    },
+    {
+      "id": "q12",
+      "type": "paraphrase",
+      "question": "free weeding tools for women",
+      "setup": "Hybrid + BM25",
+      "retrieved": [
+        "state_11",
+        "state_0",
+        "state_1"
+      ],
+      "expected": [
+        "state_11"
+      ],
+      "hit_1": true,
+      "hit_3": true,
+      "total_ms": 3645,
+      "answer": "The scheme provides the distribution of 5 Conoweeders and one Marker to 3000 Women Self Help Groups at free of cost for custom hiring. This is to ensure easy accessibility of implements for these groups, except in Chennai and The Nilgiris [state_11].",
+      "written_by": "gpt-4o-mini",
+      "term_recall": 1.0,
+      "grounded": true,
+      "warnings": [],
+      "generation_ms": 2621
+    },
+    {
+      "id": "q13",
+      "type": "paraphrase",
+      "question": "Can I borrow money to start a dairy?",
+      "setup": "FAISS",
+      "retrieved": [
+        "central_0_4",
+        "central_0_2",
+        "central_0_1"
+      ],
+      "expected": [
+        "central_0_4"
+      ],
+      "hit_1": true,
+      "hit_3": true,
+      "total_ms": 5489,
+      "answer": "Yes, you can borrow money to start a dairy. The Agricultural Term Loan scheme covers dairying among other activities. All categories of farmers are eligible for this loan, provided they have the necessary experience in the activity and required area. The repayment span is not less than 3 years and not exceeding 15 years [central_0_4].",
+      "written_by": "gpt-4o-mini",
+      "term_recall": 1.0,
+      "grounded": true,
+      "warnings": [],
+      "generation_ms": 4567
+    },
+    {
+      "id": "q13",
+      "type": "paraphrase",
+      "question": "Can I borrow money to start a dairy?",
+      "setup": "Graph",
+      "retrieved": [],
+      "expected": [
+        "central_0_4"
+      ],
+      "hit_1": false,
+      "hit_3": false,
+      "total_ms": 96,
+      "answer": "I could not find this in the scheme records.",
+      "written_by": "no evidence",
+      "term_recall": 0.0,
+      "grounded": null,
+      "warnings": [
+        "No evidence was found for this question."
+      ],
+      "generation_ms": 0
+    },
+    {
+      "id": "q13",
+      "type": "paraphrase",
+      "question": "Can I borrow money to start a dairy?",
+      "setup": "BM25",
+      "retrieved": [],
+      "expected": [
+        "central_0_4"
+      ],
+      "hit_1": false,
+      "hit_3": false,
+      "total_ms": 12,
+      "answer": "I could not find this in the scheme records.",
+      "written_by": "no evidence",
+      "term_recall": 0.0,
+      "grounded": null,
+      "warnings": [
+        "No evidence was found for this question."
+      ],
+      "generation_ms": 0
+    },
+    {
+      "id": "q13",
+      "type": "paraphrase",
+      "question": "Can I borrow money to start a dairy?",
+      "setup": "Hybrid",
+      "retrieved": [
+        "central_0_4",
+        "central_0_2",
+        "central_0_1"
+      ],
+      "expected": [
+        "central_0_4"
+      ],
+      "hit_1": true,
+      "hit_3": true,
+      "total_ms": 3377,
+      "answer": "Yes, you can borrow money to start a dairy. The Agricultural Term Loan covers dairying activities, and all categories of farmers are eligible to apply for it, provided they have necessary experience in the activity and required area [central_0_4].",
+      "written_by": "gpt-4o-mini",
+      "term_recall": 1.0,
+      "grounded": true,
+      "warnings": [],
+      "generation_ms": 2451
+    },
+    {
+      "id": "q13",
+      "type": "paraphrase",
+      "question": "Can I borrow money to start a dairy?",
+      "setup": "Hybrid + BM25",
+      "retrieved": [
+        "central_0_4",
+        "central_0_2",
+        "central_0_1"
+      ],
+      "expected": [
+        "central_0_4"
+      ],
+      "hit_1": true,
+      "hit_3": true,
+      "total_ms": 3391,
+      "answer": "Yes, you can borrow money to start a dairy. The Agricultural Term Loan scheme covers dairying among other activities. All categories of farmers are eligible provided they have necessary experience in the activity and required area. The repayment span for this loan is not less than 3 years and not exceeding 15 years [central_0_4].",
+      "written_by": "gpt-4o-mini",
+      "term_recall": 1.0,
+      "grounded": true,
+      "warnings": [],
+      "generation_ms": 2795
+    },
+    {
+      "id": "q14",
+      "type": "paraphrase",
+      "question": "I want to keep my harvest and sell later when the price is better",
+      "setup": "FAISS",
+      "retrieved": [
+        "central_0_2",
+        "central_0_1",
+        "state_3"
+      ],
+      "expected": [
+        "central_0_2"
+      ],
+      "hit_1": true,
+      "hit_3": true,
+      "total_ms": 3565,
+      "answer": "You can apply for the Produce Marketing Loan. This loan helps you store your produce to avoid distress sale. It also allows immediate renewal of crop loans for your next crop. The repayment period is up to 6 months. All categories of farmers are eligible for this loan [central_0_2].",
+      "written_by": "gpt-4o-mini",
+      "term_recall": 1.0,
+      "grounded": true,
+      "warnings": [],
+      "generation_ms": 2774
+    },
+    {
+      "id": "q14",
+      "type": "paraphrase",
+      "question": "I want to keep my harvest and sell later when the price is better",
+      "setup": "Graph",
+      "retrieved": [
+        "central_3",
+        "state_8",
+        "state_1"
+      ],
+      "expected": [
+        "central_0_2"
+      ],
+      "hit_1": false,
+      "hit_3": false,
+      "total_ms": 2395,
+      "answer": "The CONTEXT does not provide information on keeping your harvest or selling it later when the price is better.",
+      "written_by": "gpt-4o-mini",
+      "term_recall": 0.0,
+      "grounded": false,
+      "warnings": [
+        "The answer has no citation, so check it yourself."
+      ],
+      "generation_ms": 2286
+    },
+    {
+      "id": "q14",
+      "type": "paraphrase",
+      "question": "I want to keep my harvest and sell later when the price is better",
+      "setup": "BM25",
+      "retrieved": [
+        "central_3",
+        "state_1"
+      ],
+      "expected": [
+        "central_0_2"
+      ],
+      "hit_1": false,
+      "hit_3": false,
+      "total_ms": 2539,
+      "answer": "The context does not provide information on keeping your harvest and selling it later.",
+      "written_by": "gpt-4o-mini",
+      "term_recall": 0.0,
+      "grounded": false,
+      "warnings": [
+        "The answer has no citation, so check it yourself."
+      ],
+      "generation_ms": 2526
+    },
+    {
+      "id": "q14",
+      "type": "paraphrase",
+      "question": "I want to keep my harvest and sell later when the price is better",
+      "setup": "Hybrid",
+      "retrieved": [
+        "state_1",
+        "central_3",
+        "state_8"
+      ],
+      "expected": [
+        "central_0_2"
+      ],
+      "hit_1": false,
+      "hit_3": false,
+      "total_ms": 3040,
+      "answer": "The context does not provide information on whether you can keep your harvest and sell later when the price is better.",
+      "written_by": "gpt-4o-mini",
+      "term_recall": 0.0,
+      "grounded": false,
+      "warnings": [
+        "The answer has no citation, so check it yourself."
+      ],
+      "generation_ms": 2244
+    },
+    {
+      "id": "q14",
+      "type": "paraphrase",
+      "question": "I want to keep my harvest and sell later when the price is better",
+      "setup": "Hybrid + BM25",
+      "retrieved": [
+        "state_1",
+        "central_3",
+        "state_8"
+      ],
+      "expected": [
+        "central_0_2"
+      ],
+      "hit_1": false,
+      "hit_3": false,
+      "total_ms": 4765,
+      "answer": "The context does not provide specific information on storage options for your harvest or guidelines for selling later when the price is better.",
+      "written_by": "gpt-4o-mini",
+      "term_recall": 0.0,
+      "grounded": false,
+      "warnings": [
+        "The answer has no citation, so check it yourself."
+      ],
+      "generation_ms": 4228
+    },
+    {
+      "id": "q15",
+      "type": "paraphrase",
+      "question": "new improved rice varieties for my field",
+      "setup": "FAISS",
+      "retrieved": [
+        "central_2",
+        "central_1",
+        "state_1"
+      ],
+      "expected": [
+        "central_2"
+      ],
+      "hit_1": true,
+      "hit_3": true,
+      "total_ms": 3860,
+      "answer": "The Minikit Programme for Rice helps farmers by popularising newly released hybrid/high yielding varieties. All states are eligible to avail this scheme. The benefits reach farmers through State Departments of Agriculture [central_2].\n\nFor more support on rice, the Integrated Cereal Development Programme (ICDP)-Rice assists with seed distribution and demonstrations. All categories of farmers can benefit from this [central_1].\n\nYou may want to contact your local State Departments of Agriculture for more information.",
+      "written_by": "gpt-4o-mini",
+      "term_recall": 1.0,
+      "grounded": true,
+      "warnings": [],
+      "generation_ms": 3077
+    },
+    {
+      "id": "q15",
+      "type": "paraphrase",
+      "question": "new improved rice varieties for my field",
+      "setup": "Graph",
+      "retrieved": [
+        "state_4",
+        "state_9",
+        "central_1"
+      ],
+      "expected": [
+        "central_2"
+      ],
+      "hit_1": false,
+      "hit_3": false,
+      "total_ms": 2473,
+      "answer": "The CONTEXT does not provide information about new improved rice varieties for your field.",
+      "written_by": "gpt-4o-mini",
+      "term_recall": 0.0,
+      "grounded": false,
+      "warnings": [
+        "The answer has no citation, so check it yourself."
+      ],
+      "generation_ms": 2325
+    },
+    {
+      "id": "q15",
+      "type": "paraphrase",
+      "question": "new improved rice varieties for my field",
+      "setup": "BM25",
+      "retrieved": [
+        "central_2",
+        "state_1",
+        "state_9"
+      ],
+      "expected": [
+        "central_2"
+      ],
+      "hit_1": true,
+      "hit_3": true,
+      "total_ms": 2626,
+      "answer": "You can avail the Minikit Programme for Rice, which aims to increase productivity by promoting newly released hybrid or high yielding varieties. This scheme is supported 100% by the Central Government. All states, including Tamil Nadu, can participate. Benefits are provided through State Departments of Agriculture [central_2].",
+      "written_by": "gpt-4o-mini",
+      "term_recall": 1.0,
+      "grounded": true,
+      "warnings": [],
+      "generation_ms": 2615
+    },
+    {
+      "id": "q15",
+      "type": "paraphrase",
+      "question": "new improved rice varieties for my field",
+      "setup": "Hybrid",
+      "retrieved": [
+        "state_4",
+        "state_1",
+        "central_1"
+      ],
+      "expected": [
+        "central_2"
+      ],
+      "hit_1": false,
+      "hit_3": false,
+      "total_ms": 3684,
+      "answer": "The context does not provide specific information about new improved rice varieties. It mentions demonstrations on hybrid rice technology and offers assistance but does not detail any specific new varieties.",
+      "written_by": "gpt-4o-mini",
+      "term_recall": 0.0,
+      "grounded": false,
+      "warnings": [
+        "The answer has no citation, so check it yourself."
+      ],
+      "generation_ms": 2896
+    },
+    {
+      "id": "q15",
+      "type": "paraphrase",
+      "question": "new improved rice varieties for my field",
+      "setup": "Hybrid + BM25",
+      "retrieved": [
+        "state_1",
+        "state_4",
+        "central_1"
+      ],
+      "expected": [
+        "central_2"
+      ],
+      "hit_1": false,
+      "hit_3": false,
+      "total_ms": 3568,
+      "answer": "The context does not provide information on new improved rice varieties specifically. It mentions assistance for improved seed and modalities for demonstrations related to rice but does not specify the varieties available.",
+      "written_by": "gpt-4o-mini",
+      "term_recall": 0.0,
+      "grounded": false,
+      "warnings": [
+        "The answer has no citation, so check it yourself."
+      ],
+      "generation_ms": 2691
+    },
+    {
+      "id": "q16",
+      "type": "missing",
+      "question": "Who is the officer for NADP?",
+      "setup": "FAISS",
+      "retrieved": [
+        "state_7",
+        "state_8",
+        "state_4"
+      ],
+      "expected": [
+        "state_7"
+      ],
+      "hit_1": true,
+      "hit_3": true,
+      "total_ms": 3113,
+      "answer": "The CONTEXT does not state the officer for the National Agriculture Development Programme (NADP).",
+      "written_by": "gpt-4o-mini",
+      "term_recall": 1.0,
+      "grounded": null,
+      "warnings": [
+        "The answer has no citation, so check it yourself."
+      ],
+      "generation_ms": 2150
+    },
+    {
+      "id": "q16",
+      "type": "missing",
+      "question": "Who is the officer for NADP?",
+      "setup": "Graph",
+      "retrieved": [
+        "state_7"
+      ],
+      "expected": [
+        "state_7"
+      ],
+      "hit_1": true,
+      "hit_3": true,
+      "total_ms": 2602,
+      "answer": "The source does not state the officer for NADP.",
+      "written_by": "gpt-4o-mini",
+      "term_recall": 1.0,
+      "grounded": null,
+      "warnings": [
+        "The answer has no citation, so check it yourself."
+      ],
+      "generation_ms": 2495
+    },
+    {
+      "id": "q16",
+      "type": "missing",
+      "question": "Who is the officer for NADP?",
+      "setup": "BM25",
+      "retrieved": [
+        "state_7",
+        "state_0",
+        "state_2"
+      ],
+      "expected": [
+        "state_7"
+      ],
+      "hit_1": true,
+      "hit_3": true,
+      "total_ms": 2632,
+      "answer": "The source does not state the officer for the National Agriculture Development Programme (NADP).",
+      "written_by": "gpt-4o-mini",
+      "term_recall": 1.0,
+      "grounded": null,
+      "warnings": [
+        "The answer has no citation, so check it yourself."
+      ],
+      "generation_ms": 2615
+    },
+    {
+      "id": "q16",
+      "type": "missing",
+      "question": "Who is the officer for NADP?",
+      "setup": "Hybrid",
+      "retrieved": [
+        "state_7",
+        "state_8",
+        "state_4"
+      ],
+      "expected": [
+        "state_7"
+      ],
+      "hit_1": true,
+      "hit_3": true,
+      "total_ms": 2949,
+      "answer": "The source does not state the officer for the National Agriculture Development Programme (NADP).",
+      "written_by": "gpt-4o-mini",
+      "term_recall": 1.0,
+      "grounded": null,
+      "warnings": [
+        "The answer has no citation, so check it yourself."
+      ],
+      "generation_ms": 1980
+    },
+    {
+      "id": "q16",
+      "type": "missing",
+      "question": "Who is the officer for NADP?",
+      "setup": "Hybrid + BM25",
+      "retrieved": [
+        "state_7",
+        "state_1",
+        "state_4"
+      ],
+      "expected": [
+        "state_7"
+      ],
+      "hit_1": true,
+      "hit_3": true,
+      "total_ms": 2746,
+      "answer": "The source does not state the officer for the National Agriculture Development Programme (NADP).",
+      "written_by": "gpt-4o-mini",
+      "term_recall": 1.0,
+      "grounded": null,
+      "warnings": [
+        "The answer has no citation, so check it yourself."
+      ],
+      "generation_ms": 2185
+    },
+    {
+      "id": "q17",
+      "type": "missing",
+      "question": "What subsidy is there for drip irrigation?",
+      "setup": "FAISS",
+      "retrieved": [
+        "central_1",
+        "state_1",
+        "state_7"
+      ],
+      "expected": [],
+      "hit_1": null,
+      "hit_3": null,
+      "total_ms": 2632,
+      "answer": "The CONTEXT does not state any subsidy for drip irrigation.",
+      "written_by": "gpt-4o-mini",
+      "term_recall": 1.0,
+      "grounded": null,
+      "warnings": [
+        "The answer has no citation, so check it yourself."
+      ],
+      "generation_ms": 2056
+    },
+    {
+      "id": "q17",
+      "type": "missing",
+      "question": "What subsidy is there for drip irrigation?",
+      "setup": "Graph",
+      "retrieved": [],
+      "expected": [],
+      "hit_1": null,
+      "hit_3": null,
+      "total_ms": 96,
+      "answer": "I could not find this in the scheme records.",
+      "written_by": "no evidence",
+      "term_recall": 1.0,
+      "grounded": null,
+      "warnings": [
+        "No evidence was found for this question."
+      ],
+      "generation_ms": 0
+    },
+    {
+      "id": "q17",
+      "type": "missing",
+      "question": "What subsidy is there for drip irrigation?",
+      "setup": "BM25",
+      "retrieved": [
+        "central_0_4",
+        "state_9",
+        "central_1"
+      ],
+      "expected": [],
+      "hit_1": null,
+      "hit_3": null,
+      "total_ms": 3946,
+      "answer": "The source does not state any information about a subsidy for drip irrigation.",
+      "written_by": "gpt-4o-mini",
+      "term_recall": 1.0,
+      "grounded": null,
+      "warnings": [
+        "The answer has no citation, so check it yourself."
+      ],
+      "generation_ms": 3932
+    },
+    {
+      "id": "q17",
+      "type": "missing",
+      "question": "What subsidy is there for drip irrigation?",
+      "setup": "Hybrid",
+      "retrieved": [
+        "central_1",
+        "state_1",
+        "state_7"
+      ],
+      "expected": [],
+      "hit_1": null,
+      "hit_3": null,
+      "total_ms": 2695,
+      "answer": "The CONTEXT does not state any information about subsidies for drip irrigation.",
+      "written_by": "gpt-4o-mini",
+      "term_recall": 1.0,
+      "grounded": null,
+      "warnings": [
+        "The answer has no citation, so check it yourself."
+      ],
+      "generation_ms": 2113
+    },
+    {
+      "id": "q17",
+      "type": "missing",
+      "question": "What subsidy is there for drip irrigation?",
+      "setup": "Hybrid + BM25",
+      "retrieved": [
+        "central_1",
+        "state_9",
+        "state_7"
+      ],
+      "expected": [],
+      "hit_1": null,
+      "hit_3": null,
+      "total_ms": 2682,
+      "answer": "The CONTEXT does not state any information about subsidies for drip irrigation.",
+      "written_by": "gpt-4o-mini",
+      "term_recall": 1.0,
+      "grounded": null,
+      "warnings": [
+        "The answer has no citation, so check it yourself."
+      ],
+      "generation_ms": 2181
+    },
+    {
+      "id": "q18",
+      "type": "missing",
+      "question": "How much is the PM-KISAN payment?",
+      "setup": "FAISS",
+      "retrieved": [
+        "central_0_3",
+        "central_4",
+        "state_1"
+      ],
+      "expected": [],
+      "hit_1": null,
+      "hit_3": null,
+      "total_ms": 3110,
+      "answer": "The CONTEXT does not state the amount for the PM-KISAN payment.",
+      "written_by": "gpt-4o-mini",
+      "term_recall": 1.0,
+      "grounded": null,
+      "warnings": [
+        "The answer has no citation, so check it yourself."
+      ],
+      "generation_ms": 2213
+    },
+    {
+      "id": "q18",
+      "type": "missing",
+      "question": "How much is the PM-KISAN payment?",
+      "setup": "Graph",
+      "retrieved": [
+        "central_0_3"
+      ],
+      "expected": [],
+      "hit_1": null,
+      "hit_3": null,
+      "total_ms": 2089,
+      "answer": "The source does not state it.",
+      "written_by": "gpt-4o-mini",
+      "term_recall": 1.0,
+      "grounded": null,
+      "warnings": [
+        "The answer has no citation, so check it yourself."
+      ],
+      "generation_ms": 1989
+    },
+    {
+      "id": "q18",
+      "type": "missing",
+      "question": "How much is the PM-KISAN payment?",
+      "setup": "BM25",
+      "retrieved": [
+        "central_0_3",
+        "central_0",
+        "state_0"
+      ],
+      "expected": [],
+      "hit_1": null,
+      "hit_3": null,
+      "total_ms": 2203,
+      "answer": "The source does not state the amount for the PM-KISAN payment.",
+      "written_by": "gpt-4o-mini",
+      "term_recall": 1.0,
+      "grounded": null,
+      "warnings": [
+        "The answer has no citation, so check it yourself."
+      ],
+      "generation_ms": 2183
+    },
+    {
+      "id": "q18",
+      "type": "missing",
+      "question": "How much is the PM-KISAN payment?",
+      "setup": "Hybrid",
+      "retrieved": [
+        "central_0_3",
+        "central_3",
+        "central_4"
+      ],
+      "expected": [],
+      "hit_1": null,
+      "hit_3": null,
+      "total_ms": 3489,
+      "answer": "The source does not state the amount for the PM-KISAN payment.",
+      "written_by": "gpt-4o-mini",
+      "term_recall": 1.0,
+      "grounded": null,
+      "warnings": [
+        "The answer has no citation, so check it yourself."
+      ],
+      "generation_ms": 2587
+    },
+    {
+      "id": "q18",
+      "type": "missing",
+      "question": "How much is the PM-KISAN payment?",
+      "setup": "Hybrid + BM25",
+      "retrieved": [
+        "central_0_3",
+        "central_3",
+        "central_0"
+      ],
+      "expected": [],
+      "hit_1": null,
+      "hit_3": null,
+      "total_ms": 3080,
+      "answer": "The source does not state the PM-KISAN payment amount.",
+      "written_by": "gpt-4o-mini",
+      "term_recall": 1.0,
+      "grounded": null,
+      "warnings": [
+        "The answer has no citation, so check it yourself."
+      ],
+      "generation_ms": 2296
+    }
+  ],
+  "winners": [
+    {
+      "id": "q01",
+      "winner": "bm25",
+      "right": false
+    },
+    {
+      "id": "q02",
+      "winner": "bm25",
+      "right": true
+    },
+    {
+      "id": "q03",
+      "winner": "graph",
+      "right": true
+    },
+    {
+      "id": "q04",
+      "winner": "bm25",
+      "right": true
+    },
+    {
+      "id": "q05",
+      "winner": "graph",
+      "right": true
+    },
+    {
+      "id": "q06",
+      "winner": "graph",
+      "right": true
+    },
+    {
+      "id": "q07",
+      "winner": "bm25",
+      "right": true
+    },
+    {
+      "id": "q08",
+      "winner": "bm25",
+      "right": true
+    },
+    {
+      "id": "q09",
+      "winner": "graph",
+      "right": true
+    },
+    {
+      "id": "q10",
+      "winner": "graph",
+      "right": true
+    },
+    {
+      "id": "q11",
+      "winner": "graph",
+      "right": false
+    },
+    {
+      "id": "q12",
+      "winner": "graph",
+      "right": true
+    },
+    {
+      "id": "q13",
+      "winner": null,
+      "right": null
+    },
+    {
+      "id": "q14",
+      "winner": "bm25",
+      "right": false
+    },
+    {
+      "id": "q15",
+      "winner": "bm25",
+      "right": true
+    },
+    {
+      "id": "q16",
+      "winner": "graph",
+      "right": true
+    },
+    {
+      "id": "q17",
+      "winner": "bm25",
+      "right": null
+    },
+    {
+      "id": "q18",
+      "winner": "graph",
+      "right": null
+    }
+  ]
+}

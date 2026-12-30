@@ -1,0 +1,16 @@
+fastapi
+uvicorn
+pydantic
+python-dotenv
+requests
+beautifulsoup4
+numpy
+faiss-cpu
+neo4j
+rank-bm25
+openai
+langsmith
+streamlit
+pyvis
+pytest
+playwright

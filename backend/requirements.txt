@@ -1,0 +1,11 @@
+# Packages of the backend. The versions are fixed, so the image is the
+# same today and next year.
+fastapi==0.170.1
+uvicorn==0.58.0
+python-dotenv==1.2.5
+numpy==2.6.0
+faiss-cpu==1.16.1
+neo4j==6.4.1
+rank-bm25==0.2.2
+openai==3.76.1
+langsmith==0.18.3

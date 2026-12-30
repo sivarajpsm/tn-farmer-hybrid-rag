@@ -1,0 +1,12 @@
+# These files never go into an image.
+# Most important: .env has your secret keys.
+.env
+venv/
+.venv/
+.git/
+data/
+evals/
+*_old/
+frontend_v1/
+*.zip
+**/__pycache__/

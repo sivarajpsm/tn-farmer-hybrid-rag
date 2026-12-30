@@ -1,0 +1,113 @@
+# STEP 10: Start the whole project with one command.
+#
+#   docker compose up --build -d     start everything
+#   docker compose ps                show the status
+#   docker compose logs backend      show the messages of one service
+#   docker compose down              stop everything (the data stays)
+#
+# The start order:
+#   neo4j -> graph-loader -> backend -> frontend
+# Each service waits until the one before it is really ready.
+
+name: tn-farmer-rag
+
+services:
+  # ---------------------------------------------------------------
+  # 1. The graph database
+  # ---------------------------------------------------------------
+  neo4j:
+    image: neo4j:5
+    environment:
+      # ${...} is read from the .env file.
+      NEO4J_AUTH: ${NEO4J_USER}/${NEO4J_PASSWORD}
+    ports:
+      # 127.0.0.1 = only this computer can open it, not the network.
+      - "127.0.0.1:7474:7474"
+      - "127.0.0.1:7687:7687"
+    volumes:
+      - neo4j-data:/data
+    healthcheck:
+      # Healthy = it can log in and answer a query.
+      test: ["CMD", "cypher-shell", "-u", "${NEO4J_USER}", "-p", "${NEO4J_PASSWORD}", "RETURN 1"]
+      interval: 10s
+      timeout: 10s
+      retries: 12
+      start_period: 30s
+
+  # ---------------------------------------------------------------
+  # 2. Load the graph once, then stop
+  # ---------------------------------------------------------------
+  graph-loader:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+    command: ["python", "scripts/build_graph.py"]
+    env_file: .env
+    environment:
+      # Inside Docker, a service is found by its NAME. "localhost"
+      # would mean the container itself.
+      NEO4J_URI: bolt://neo4j:7687
+    volumes:
+      - ./data:/app/data:ro
+    depends_on:
+      neo4j:
+        condition: service_healthy
+
+  # ---------------------------------------------------------------
+  # 3. The API
+  # ---------------------------------------------------------------
+  backend:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+    env_file: .env
+    environment:
+      NEO4J_URI: bolt://neo4j:7687
+    ports:
+      - "127.0.0.1:8000:8000"
+    volumes:
+      # :ro = read only. The API must not change our data.
+      - ./data:/app/data:ro
+      - ./evals:/app/evals:ro
+    healthcheck:
+      # Healthy = /health answers with "status": "ok".
+      test:
+        - CMD
+        - python
+        - -c
+        - "import json, urllib.request as r; assert json.load(r.urlopen('http://127.0.0.1:8000/health'))['status'] == 'ok'"
+      interval: 10s
+      timeout: 5s
+      retries: 6
+      start_period: 15s
+    depends_on:
+      neo4j:
+        condition: service_healthy
+      graph-loader:
+        condition: service_completed_successfully
+
+  # ---------------------------------------------------------------
+  # 4. The screen
+  # ---------------------------------------------------------------
+  frontend:
+    build:
+      context: ./frontend
+    environment:
+      BACKEND_URL: http://backend:8000
+    ports:
+      - "127.0.0.1:8501:8501"
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request as r; r.urlopen('http://127.0.0.1:8501/_stcore/health')"]
+      interval: 10s
+      timeout: 5s
+      retries: 6
+      start_period: 15s
+    depends_on:
+      backend:
+        condition: service_healthy
+
+# The database files live here, so they survive "docker compose down".
+# It is the same volume that we created by hand in Step 3.
+volumes:
+  neo4j-data:
+    name: tn-farmer-neo4j-data

@@ -1,0 +1,388 @@
+{
+  "model": "text-embedding-3-small",
+  "chunks": [
+    {
+      "chunk_id": "central_0",
+      "scheme_title": "Institutional Credit Facilities",
+      "aliases": [
+        "KCC"
+      ],
+      "level": "central",
+      "state": "All India",
+      "crop": "Paddy",
+      "source_file": "central_0.md",
+      "source_url": "https://agritech.tnau.ac.in/expert_system/paddy/Schemes.html#cs",
+      "officers": [],
+      "subsidies": [],
+      "text": "Scheme: Institutional Credit Facilities\nRelated short names: KCC\n## Details\n- Institutional credit is the vital factor in agricultural development.\n- The National Agriculture Policy targeted annual growth rate of 4 percent over the 10th plan period.\n- The Task Force on Agricultural Credit has given the main emphasis on adequate and timely credit support to the farmers, particularly small and marginal farmers for adoption of modern technology and improved agricultural practices.\n- The institutional credit disbursed through co-operatives, Commercial Banks and Regional Rural Banks.\n- The institutional credit to Agriculture is offered in the form of short term, medium term and long term credit facilities:\nShort term and medium term loans\nLong term loan\nLoans available: Crop Loan, Produce Marketing Loan, Kisan Credit Card Scheme (KCCS), Agricultural Term Loan"
+    },
+    {
+      "chunk_id": "central_0_1",
+      "scheme_title": "Crop Loan",
+      "aliases": [],
+      "level": "central",
+      "state": "All India",
+      "crop": "Paddy",
+      "source_file": "central_0.md",
+      "source_url": "https://agritech.tnau.ac.in/expert_system/paddy/Schemes.html#cs",
+      "officers": [],
+      "subsidies": [],
+      "text": "Scheme: Crop Loan\nPart of: Institutional Credit Facilities\nEligibility: All categories of farmers.\nObjective and facilities: To meet cultivation expenses for various crops as short-term loan. This loan is extended in the form of direct finance to farmers with a repayment period not exceeding 18 months."
+    },
+    {
+      "chunk_id": "central_0_2",
+      "scheme_title": "Produce Marketing Loan",
+      "aliases": [],
+      "level": "central",
+      "state": "All India",
+      "crop": "Paddy",
+      "source_file": "central_0.md",
+      "source_url": "https://agritech.tnau.ac.in/expert_system/paddy/Schemes.html#cs",
+      "officers": [],
+      "subsidies": [],
+      "text": "Scheme: Produce Marketing Loan\nPart of: Institutional Credit Facilities\nEligibility: All categories of farmers.\nObjective and facilities: This loan is given to help farmers to store produce on their own to avoid distress sale. This loan also facilitates immediate renewal of crop loans for next crop. The repayment period of the loan does not exceed 6 months."
+    },
+    {
+      "chunk_id": "central_0_3",
+      "scheme_title": "Kisan Credit Card Scheme (KCCS)",
+      "aliases": [
+        "KCC"
+      ],
+      "level": "central",
+      "state": "All India",
+      "crop": "Paddy",
+      "source_file": "central_0.md",
+      "source_url": "https://agritech.tnau.ac.in/expert_system/paddy/Schemes.html#cs",
+      "officers": [],
+      "subsidies": [],
+      "text": "Scheme: Kisan Credit Card Scheme (KCCS)\nRelated short names: KCC\nPart of: Institutional Credit Facilities\nEligibility: All agriculture clients having good track record for the last two years.\nObjective and facilities: This card provides running account facilities to farmers to meet their production credit and contingency needs. Minimum credit limit is Rs. 3000/-. Credit limit is based on operational land holding, cropping pattern and scale of finance. The Kisan Credit Card is valid for 3 years subject to annual review. It also covers personal insurance against death or permanent disability for maximum amount of Rs. 50,000 and Rs. 25,000 respectively."
+    },
+    {
+      "chunk_id": "central_0_4",
+      "scheme_title": "Agricultural Term Loan",
+      "aliases": [],
+      "level": "central",
+      "state": "All India",
+      "crop": "Paddy",
+      "source_file": "central_0.md",
+      "source_url": "https://agritech.tnau.ac.in/expert_system/paddy/Schemes.html#cs",
+      "officers": [],
+      "subsidies": [],
+      "text": "Scheme: Agricultural Term Loan\nPart of: Institutional Credit Facilities\nEligibility: All categories of farmers (small/medium and agricultural labourers) are eligible, provided they have necessary experience in the activity and required area.\nObjective and facilities: The banks extend this loan to farmers to create assets facilitating crop production/income generation. Activities covered under this scheme are land development, minor irrigation, farm mechanization, plantation and horticulture, dairying, poultry, sericulture, dry land / waste land development schemes etc. This loan is offered in the form of direct finance to farmers with a repayment span not lass than 3 years and not exceeding 15 years."
+    },
+    {
+      "chunk_id": "central_1",
+      "scheme_title": "Integrated Cereal Development Programme (ICDP)-Rice",
+      "aliases": [],
+      "level": "central",
+      "state": "All India",
+      "crop": "Paddy",
+      "source_file": "central_1.md",
+      "source_url": "https://agritech.tnau.ac.in/expert_system/paddy/Schemes.html#cs",
+      "officers": [
+        "District Agriculture Officer"
+      ],
+      "subsidies": [
+        "Details - Subsidy is available under the Scheme on various components including agriculture implements such as Plant Protection Equipments. Subsidy is also available on certified quality seeds and IPM demonstrations. Subsidy per farmer or per activity should not exceed 25% of the cost or the present subsidy level approved under the schemes, whichever is lower"
+      ],
+      "text": "Scheme: Integrated Cereal Development Programme (ICDP)-Rice\n## Details\nSponsored by Central Government\nFunding Pattern - 100 % central sponsored\nDescription\nThe major programme components covered under the ICDP-Rice are as under : i) Field Demonstration ii) Farmers Field School iii) IPM Demonstration iv) Seed Distribution v) Farmers Training vi) Sprayer P.P. Equipment vii) Hand Tool viii) Farm Implements ix) Power Tiller\nEligibility criteria - All Categories of Farmers\nBeneficiaries - Individual,Family,Community,Women,other\nDetails - Subsidy is available under the Scheme on various components including agriculture implements such as Plant Protection Equipments. Subsidy is also available on certified quality seeds and IPM demonstrations. Subsidy per farmer or per activity should not exceed 25% of the cost or the present subsidy level approved under the schemes, whichever is lower\nHow to Avail - Selection of beneficiaries to be done through recommendation of District Agriculture Officer."
+    },
+    {
+      "chunk_id": "central_2",
+      "scheme_title": "Minikit Programme for Rice: Ministry of Agriculture",
+      "aliases": [],
+      "level": "central",
+      "state": "All India",
+      "crop": "Paddy",
+      "source_file": "central_2.md",
+      "source_url": "https://agritech.tnau.ac.in/expert_system/paddy/Schemes.html#cs",
+      "officers": [],
+      "subsidies": [],
+      "text": "Scheme: Minikit Programme for Rice: Ministry of Agriculture\n## Details\nSponsored by Central Government\nFunding Pattern The programme is 100% funded by the Government of India.\nMinistry/Department Department of Agriculture & Cooperation\nDescription The objective of the scheme is to increase the productivity by popularising the use of newly released hybrid/high yielding varieties and spread the area coverage under location specific high yielding varieties/hybrids.\nEligibility criteria All states are eligible to avail this scheme.\nHow to Avail The benefits of the scheme reach the farmers through State Departments of Agriculture"
+    },
+    {
+      "chunk_id": "central_3",
+      "scheme_title": "Minimum support price scheme",
+      "aliases": [
+        "MSP"
+      ],
+      "level": "central",
+      "state": "All India",
+      "crop": "Paddy",
+      "source_file": "central_3.md",
+      "source_url": "https://agritech.tnau.ac.in/expert_system/paddy/Schemes.html#cs",
+      "officers": [],
+      "subsidies": [],
+      "text": "Scheme: Minimum support price scheme\nRelated short names: MSP\n## Details\n- Minimum price for a product,established by a government and supported by payments to producers in the event that the market price falls below the specified minimum price.\n- A price support scheme can also be an agreement set in order by the government, where the government agrees to purchase the surplus of at a minimum price.\n- For example, if a price floor were set in place for paddy, the government would be forced to purchase the resulting surplus from the paddy farmers (thereby subsidizing the farmers) and store or otherwise dispose it.\n- The price support scheme is basically to ensure farmers a minimum support price which is worked out by the Commission for Agricultural Costs and Prices (CACP) set up by the Government of India.\n- In the procurement operation, National Agricultural Co-operative Marketing Federation -NAFED appoints state level agencies in consultation with the State Governments who in turn involve their co-operative marketing societies for the procurement at the field level.\n- This scheme safeguards the farmers' interest especially during periods of high production and crash in price.\nCommodity | Variety | Minimum support price (2010-11)\nPaddy | Common | 1000\nGrade 'A' | 1030"
+    },
+    {
+      "chunk_id": "central_4",
+      "scheme_title": "National Agricultural Insurance Scheme (NAIS)",
+      "aliases": [],
+      "level": "central",
+      "state": "All India",
+      "crop": "Paddy",
+      "source_file": "central_4.md",
+      "source_url": "https://agritech.tnau.ac.in/expert_system/paddy/Schemes.html#cs",
+      "officers": [],
+      "subsidies": [
+        "Provides subsidy of 50 percent in premium of small and marginal farmers. The subsidy will be phased out over a period of 5 years on sunset basis."
+      ],
+      "text": "Scheme: National Agricultural Insurance Scheme (NAIS)\n## Details\nBeneficiaries:\nScheme is available to all farmers loanee and non-loanee both irrespective of the size of their holding.\nObjectives/facilities:\n- To provide insurance coverage and financial support to the farmers in the event of failure of any of the notified crop as a result of natural calamities, pests and diseases attack.\n- To encourage the farmers to adopt progressive farming practices, high value in-puts and high technology in agriculture.\n- To help to stabilize farm incomes, particularly in disaster years.\n- General Insurance Corporation of India (GIC) is the Implementing Agency.\n- Sum insured may extend to the value of threshold yield of the area insured.\n- Provides subsidy of 50 percent in premium of small and marginal farmers. The subsidy will be phased out over a period of 5 years on sunset basis."
+    },
+    {
+      "chunk_id": "state_0",
+      "scheme_title": "Assistance to the farmers for quality seed production",
+      "aliases": [],
+      "level": "state",
+      "state": "Tamil Nadu",
+      "crop": "Paddy",
+      "source_file": "state_0.md",
+      "source_url": "https://agritech.tnau.ac.in/expert_system/paddy/Schemes.html#sls",
+      "officers": [
+        "Assistant Director of Agriculture",
+        "Assistant Agricultural Officer",
+        "Joint Director of Agriculture",
+        "Deputy Agricultural Officer",
+        "Assistant Seed Officer",
+        "Agricultural Officer"
+      ],
+      "subsidies": [
+        "Paddy Premium for the production of Certified class seeds Rs.2/- per Kg of seed"
+      ],
+      "text": "Scheme: Assistance to the farmers for quality seed production\n## Benefits\nA. Seed Multiplication Scheme of Paddy\n- In order to encourage the farmers and to offset the special efforts taken by them incentive is provided for all the seeds produced by the farmers.\n- Paddy Premium for the production of Certified class seeds Rs.2/- per Kg of seed\n## Eligibility\n- All farmers who produce and supply the seeds to the Department of Agriculture on Contract basis are eligible to enroll and register their seed farms under this programme.\n- Preference will be given to farm women groups, Farmers Interest Groups.\n- The required source seed will be supplied by the Department of Agriculture through the Agricultural Extension Centres on payment.\n- The farmers should follow the guidelines given by the field level functionaries / Seed Certification officers to maintain the Quality.\n## Officers\n- Assistant Agricultural officer at the Village Level\n- Assistant Seed Officer / Deputy Agricultural Officer / Agricultural Officer at the Block Level\n- The Assistant Director of Agriculture at the Block Level\n- The Joint Director of Agriculture at the District Level"
+    },
+    {
+      "chunk_id": "state_1",
+      "scheme_title": "Assistance to farmers for increasing the crop productivity Macro Management Mode Schemes",
+      "aliases": [
+        "SRI",
+        "IPM"
+      ],
+      "level": "state",
+      "state": "Tamil Nadu",
+      "crop": "Paddy",
+      "source_file": "state_1.md",
+      "source_url": "https://agritech.tnau.ac.in/expert_system/paddy/Schemes.html#sls",
+      "officers": [
+        "Assistant Director of Agriculture",
+        "Assistant Agricultural Officer",
+        "Joint Director of Agriculture",
+        "Deputy Agricultural Officer",
+        "Assistant Seed Officer",
+        "Agricultural Officer"
+      ],
+      "subsidies": [
+        "a.Quality seed Distribution through seed village concept: A subsidy of Rs.5 per kg of paddy seeds will be allowed in the sale price at the time of purchase at the Agricultural Extension Centers or 50% cost whichever is less",
+        "b. Demonstrations on System of Rice Intensification: Assistance for improved seed, Conoweeder, Marker, Bio fertilizers and Micro Nutrient Mixture - Subsidy of Rs 3000 per demonstration of 0.4 Ha each.",
+        "c. Integrated Pest Management Demonstration cum Training @30 farmers per training (Farmers Field School) - A lumpsum provision of Rs.17,000 includes Honororium, Training material and conduct of field days"
+      ],
+      "text": "Scheme: Assistance to farmers for increasing the crop productivity Macro Management Mode Schemes\nRelated short names: SRI, IPM\n## Benefits\nCereals Development Programme - Paddy\n- a.Quality seed Distribution through seed village concept: A subsidy of Rs.5 per kg of paddy seeds will be allowed in the sale price at the time of purchase at the Agricultural Extension Centers or 50% cost whichever is less\n- b. Demonstrations on System of Rice Intensification: Assistance for improved seed, Conoweeder, Marker, Bio fertilizers and Micro Nutrient Mixture - Subsidy of Rs 3000 per demonstration of 0.4 Ha each.\n- c. Integrated Pest Management Demonstration cum Training @30 farmers per training (Farmers Field School) - A lumpsum provision of Rs.17,000 includes Honororium, Training material and conduct of field days\n## Eligibility\n- All farmers are eligible to avail the subsidy under this scheme. Preference will be given to Small/Marginal women farmers and 30% flow will be assured to SC/ST\n- This Scheme is in operation in all the districts of the state except Chennai, The Nilgiris and NFSM rice implementing districts of Nagapattinam, Tiruvarur, Sivagangai, Ramanathapuram and Pudukkottai.\n## Officers\n- Assistant Agricultural officer at the Village Level\n- Assistant Seed Officer / Deputy Agricultural Officer / Agricultural Officer at the Block Level\n- The Assistant Director of Agriculture at the Block Level. The Joint Director of Agriculture at the District Level"
+    },
+    {
+      "chunk_id": "state_10",
+      "scheme_title": "Promoting SRI in 40000 Ha. through conduct of demonstrations",
+      "aliases": [],
+      "level": "state",
+      "state": "Tamil Nadu",
+      "crop": "Paddy",
+      "source_file": "state_10.md",
+      "source_url": "https://agritech.tnau.ac.in/expert_system/paddy/Schemes.html#sls",
+      "officers": [],
+      "subsidies": [
+        "a. Supply of seeds and other key inputs @ Rs.800/- per ha",
+        "b. Supply of Conoweeder and Marker @ Rs.2200/- per ha"
+      ],
+      "text": "Scheme: Promoting SRI in 40000 Ha. through conduct of demonstrations\n## Details\na. Supply of seeds and other key inputs @ Rs.800/- per ha\nb. Supply of Conoweeder and Marker @ Rs.2200/- per ha\nFarmers of all districts adopting SRI except Chennai, The Nilgiris and Kanyakumari."
+    },
+    {
+      "chunk_id": "state_11",
+      "scheme_title": "Distribution of Conoweeder and Marker to 3000 Women Self Help Groups",
+      "aliases": [],
+      "level": "state",
+      "state": "Tamil Nadu",
+      "crop": "Paddy",
+      "source_file": "state_11.md",
+      "source_url": "https://agritech.tnau.ac.in/expert_system/paddy/Schemes.html#sls",
+      "officers": [],
+      "subsidies": [
+        "Supply of 5 Conoweeders and one Marker @ Rs.7400/- per women group at free of cost for custom hiring to ensure easy accessibility of implements 3000 TANWABE / SHG Women Groups of all districts except Chennai and The Nilgiris"
+      ],
+      "text": "Scheme: Distribution of Conoweeder and Marker to 3000 Women Self Help Groups\n## Details\nSupply of 5 Conoweeders and one Marker @ Rs.7400/- per women group at free of cost for custom hiring to ensure easy accessibility of implements 3000 TANWABE / SHG Women Groups of all districts except Chennai and The Nilgiris"
+    },
+    {
+      "chunk_id": "state_2",
+      "scheme_title": "Tamil Nadu Agricultural Modernization and Water bodies Restoration Management (IAMWARM)",
+      "aliases": [],
+      "level": "state",
+      "state": "Tamil Nadu",
+      "crop": "Paddy",
+      "source_file": "state_2.md",
+      "source_url": "https://agritech.tnau.ac.in/expert_system/paddy/Schemes.html#sls",
+      "officers": [
+        "Assistant Director of Agriculture",
+        "Assistant Agricultural Officer",
+        "Joint Director of Agriculture",
+        "Deputy Agricultural Officer",
+        "Assistant Seed Officer",
+        "Agricultural Officer"
+      ],
+      "subsidies": [
+        "a.Demonstrations Paddy SRI (1 ha) 100% subsidy (or) Rs.6,000/-"
+      ],
+      "text": "Scheme: Tamil Nadu Agricultural Modernization and Water bodies Restoration Management (IAMWARM)\n## Benefits\n- a.Demonstrations Paddy SRI (1 ha) 100% subsidy (or) Rs.6,000/-\n## Eligibility\n- All farmers through Water Users’ Association in the respective phase I (2007-08), Phase II (2008-09), Phase III (2009-10) are benefited under this scheme.\n## Officers\n- Assistant Agricultural officer at the Village Level\n- Assistant seed officer /Deputy Agricultural Officer / Agricultural Officer at the Block Level\n- The Assistant Director of Agriculture at the Block Level\n- The Joint Director of Agriculture at the District Level"
+    },
+    {
+      "chunk_id": "state_3",
+      "scheme_title": "Seed Village Scheme",
+      "aliases": [],
+      "level": "state",
+      "state": "Tamil Nadu",
+      "crop": "Paddy",
+      "source_file": "state_3.md",
+      "source_url": "https://agritech.tnau.ac.in/expert_system/paddy/Schemes.html#sls",
+      "officers": [
+        "Assistant Director of Agriculture",
+        "Assistant Agricultural Officer",
+        "Joint Director of Agriculture",
+        "Deputy Agricultural Officer",
+        "Assistant Seed Officer",
+        "Agricultural Officer"
+      ],
+      "subsidies": [
+        "a.Distribution of Foundation / Certified seeds of Paddy at 50% cost for the production of quality seeds by farmers",
+        "b.Three Days Training on seed production technology in three important phases of the crops to farmers who receive seeds from the department @ 50% cost for production of quality Seeds. 50 farmers per training totally 8000 training per year.",
+        "c. Supply of Storage Bin to the farmers. Rs.3000/- for 20 qtl bin and Rs.1500/- for 10 qtl. bin (or) 33% cost of bin",
+        "Rs.2000/- for 20 qtl bin and Rs.1000/- for 10 qtl. bin (or) 25% cost of bin"
+      ],
+      "text": "Scheme: Seed Village Scheme\n## Benefits\n- a.Distribution of Foundation / Certified seeds of Paddy at 50% cost for the production of quality seeds by farmers\n- b.Three Days Training on seed production technology in three important phases of the crops to farmers who receive seeds from the department @ 50% cost for production of quality Seeds. 50 farmers per training totally 8000 training per year.\n- c. Supply of Storage Bin to the farmers. Rs.3000/- for 20 qtl bin and Rs.1500/- for 10 qtl. bin (or) 33% cost of bin\n- Rs.2000/- for 20 qtl bin and Rs.1000/- for 10 qtl. bin (or) 25% cost of bin\n## Eligibility\n- All the farmers in the State who are willing to produce quality seeds from their lands for their own use and for distribution to other farmers.\n## Officers\n- Assistant Agricultural officer at the Village Level\n- Assistant seed officer /Deputy Agricultural Officer / Agricultural Officer at the Block Level\n- The Assistant Director of Agriculture at the Block Level\n- The Joint Director of Agriculture at the District Level"
+    },
+    {
+      "chunk_id": "state_4",
+      "scheme_title": "National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts",
+      "aliases": [
+        "NFSM"
+      ],
+      "level": "state",
+      "state": "Tamil Nadu",
+      "crop": "Paddy",
+      "source_file": "state_4.md",
+      "source_url": "https://agritech.tnau.ac.in/expert_system/paddy/Schemes.html#sls",
+      "officers": [
+        "Assistant Director of Agriculture",
+        "Assistant Agricultural Officer",
+        "Joint Director of Agriculture",
+        "Deputy Agricultural Officer",
+        "Assistant Seed Officer",
+        "Agricultural Officer"
+      ],
+      "subsidies": [
+        "Inputs for the Demonstration on improved package of practice @ Rs.2500/- Demo of 0.4 ha or 50% cost whichever is less",
+        "Inputs for the Demonstration on SRI @ Rs.3000/- Demo of 0.4 ha or 50% cost whichever is less",
+        "Inputs for the Demonstration on Hybrid rice technology @ Rs.3000/- demo of 0.4 ha or 50% cost whichever is less",
+        "Production incentive Hybrid rice seeds @ Rs.1000/-qtl",
+        "Distribution subsidy of Hybrid rice seeds @ Rs.2000/-qtl or 50% cost whichever is less",
+        "Incentives for Micro Nutrients @ Rs.500/-ha or 50% cost whichever is less",
+        "Incentives for Conoweeder and other Farm Implements @ Rs.3000/- implement per farmer or 50% cost whichever is less",
+        "Plant Protection Chemicals and Bio-Pesticides @ of 50% subsidy or Rs.500/- ha whichever is less.",
+        "Distribution of Transplanter at Rs.70,000/-(or) 50% cost whichever is less"
+      ],
+      "text": "Scheme: National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts\nRelated short names: NFSM\n## Benefits\n- Inputs for the Demonstration on improved package of practice @ Rs.2500/- Demo of 0.4 ha or 50% cost whichever is less\n- Inputs for the Demonstration on SRI @ Rs.3000/- Demo of 0.4 ha or 50% cost whichever is less\n- Inputs for the Demonstration on Hybrid rice technology @ Rs.3000/- demo of 0.4 ha or 50% cost whichever is less\n- Production incentive Hybrid rice seeds @ Rs.1000/-qtl\n- Distribution subsidy of Hybrid rice seeds @ Rs.2000/-qtl or 50% cost whichever is less\n- Incentives for Micro Nutrients @ Rs.500/-ha or 50% cost whichever is less\n- Incentives for Conoweeder and other Farm Implements @ Rs.3000/- implement per farmer or 50% cost whichever is less\n- Plant Protection Chemicals and Bio-Pesticides @ of 50% subsidy or Rs.500/- ha whichever is less.\n- Distribution of Transplanter at Rs.70,000/-(or) 50% cost whichever is less\n## Eligibility\n- All farmers in the National Food Security Mission Rice districts. 33% of the allocation to SF / MF / Women farmers. 16% of the total allocation to SC farmers and 8% to ST farmers. Assistance limited to five hectare per farmer.\n## Officers\n- Assistant Agricultural officer at the Village Level\n- Assistant Seed Officer / Deputy Agricultural Officer / Agricultural Officer at the Block Level\n- The Assistant Director of Agriculture at the Block Level\n- The Joint Director of Agriculture at the District Level"
+    },
+    {
+      "chunk_id": "state_5",
+      "scheme_title": "Agricultural Mechanisation Programme",
+      "aliases": [],
+      "level": "state",
+      "state": "Tamil Nadu",
+      "crop": "Paddy",
+      "source_file": "state_5.md",
+      "source_url": "https://agritech.tnau.ac.in/expert_system/paddy/Schemes.html#sls",
+      "officers": [
+        "Assistant Executive Engineer",
+        "Superintending Engineer",
+        "Executive Engineer",
+        "Chief Engineer"
+      ],
+      "subsidies": [
+        "Benefits offered (Subsidy): 25% of the cost of machinery / implements or the ceiling limit prescribed by Government of India for each machinery / implement, whichever is less"
+      ],
+      "text": "Scheme: Agricultural Mechanisation Programme\n## Details\nName of Scheme: Agricultural Mechanisation Programme\nProject Area: All Districts (Except Chennai)\nDetails of Works: Subsidy assistance is provided to farmers for procuring Agricultural Machinery and implements such as Tractors, Power Tillers, Self propelled Paddy Transplanters, Self propelled paddy reapers, Rotavator, Cultivator, Disc Plough, Chisel Plough etc\nBenefits offered (Subsidy): 25% of the cost of machinery / implements or the ceiling limit prescribed by Government of India for each machinery / implement, whichever is less\nOfficer to be approached: Assistant Executive Engineer, AED in the Revenue Division; Executive Engineer, AED in the District; Superintending Engineer, AED in the Region; Chief Engineer, Agricultural Engineering Department, Nandanam, Chennai-35. Phone 2435 2686 , 2435 2622"
+    },
+    {
+      "chunk_id": "state_6",
+      "scheme_title": "Land Development Scheme",
+      "aliases": [],
+      "level": "state",
+      "state": "Tamil Nadu",
+      "crop": "Paddy",
+      "source_file": "state_6.md",
+      "source_url": "https://agritech.tnau.ac.in/expert_system/paddy/Schemes.html#sls",
+      "officers": [
+        "Assistant Executive Engineer",
+        "Superintending Engineer",
+        "Executive Engineer",
+        "Chief Engineer"
+      ],
+      "subsidies": [],
+      "text": "Scheme: Land Development Scheme\n## Details\nName of Scheme: Land Development Scheme\nArea of operation: All Districts\nDetails of Works: Land Shaping; Land Levelling; Land Reclamation; Ploughing, Puddling; Paddy Harvesting by Combine Harvester\nBenefits offered (Subsidy): Agricultural Engineering Department hires out machinery to (Subsidy) farmers as per Government approved hire charges and execute the above works. (Hire charges of machinery are furnished below)\nEligibility: Farmers of all categories\nTime-limit for Implementation: Machinery are allotted on priority basis\nOfficer to be approached: Assistant Executive Engineer , AED in the Revenue Division; Executive Engineer , AED in District; Superintending Engineer , AED in the Region; Chief Engineer, Agricultural Engineering Department, Nandanam, Chennai-35. Phone 2435 2686 , 2435 2622\nDetails of hire charges of Land Development Machinery\nSl. No. | Name of Machinery | Hire Charges (Rs. per hour- With Diesel)\n1 | Tractor | 265\n2 | Bulldozer | 670\n3 | Tractor mounted Combine Harvester | 780\n4 | Class crop Tiger Combine Harvesters rubber track type | 1130"
+    },
+    {
+      "chunk_id": "state_7",
+      "scheme_title": "National Agriculture Development Programme (NADP)",
+      "aliases": [],
+      "level": "state",
+      "state": "Tamil Nadu",
+      "crop": "Paddy",
+      "source_file": "state_7.md",
+      "source_url": "https://agritech.tnau.ac.in/expert_system/paddy/Schemes.html#sls",
+      "officers": [],
+      "subsidies": [
+        "Benefits offered (Subsidy): 50% subsidy assistance is provided to farmers for purchasing newly developed agricultural implements such as mini combine harvester, multi crop thrasher, paddy transplanter , and 25% subsidy assistance is provided to farmers for purchasing conventional machinery / implements such as power tiller, rotavator, cultivator, offset disc harrow, disc plough etc"
+      ],
+      "text": "Scheme: National Agriculture Development Programme (NADP)\n## Details\nName of Scheme: National Agriculture Development Programme (NADP)\nProject Area: All Districts (except Chennai)\nSl.No | Component | Item of works\n1 | Agricultural Mechanisation | a) Introduction of newly developed agricultural machinery / implements b) Popularising conventional machinery / implements.\n2 | Dry Land Development | Plastic lined farm pond with portable sprinkler unit b) Unlined farm pond c) Compartmental Bunding\n3 | Establishment of land resources inventory and GIS data base | Digitisation of cadastral maps of potential crop growing villages\nBenefits offered (Subsidy): 50% subsidy assistance is provided to farmers for purchasing newly developed agricultural implements such as mini combine harvester, multi crop thrasher, paddy transplanter , and 25% subsidy assistance is provided to farmers for purchasing conventional machinery / implements such as power tiller, rotavator, cultivator, offset disc harrow, disc plough etc"
+    },
+    {
+      "chunk_id": "state_8",
+      "scheme_title": "Rain Water Harvesting and Runoff Management Programme and NABARD assisted Rain Water Harvesting Programme",
+      "aliases": [],
+      "level": "state",
+      "state": "Tamil Nadu",
+      "crop": "Paddy",
+      "source_file": "state_8.md",
+      "source_url": "https://agritech.tnau.ac.in/expert_system/paddy/Schemes.html#sls",
+      "officers": [
+        "Assistant Executive Engineer",
+        "Superintending Engineer",
+        "Executive Engineer",
+        "Chief Engineer"
+      ],
+      "subsidies": [
+        "Benefits offered (Subsidy): 100% grant is provided on cost of works taken up in community lands. However, the beneficiaries are required to contribute 10% of the cost of works (it is 5% in case of SC/ST) in cash which will be deposited in the name of the Village Development Association / Watershed Association for future maintenance of the assets created. 90% subsidy is provided on cost of works in patta lands and the remaining 10% is collected as beneficiary share"
+      ],
+      "text": "Scheme: Rain Water Harvesting and Runoff Management Programme and NABARD assisted Rain Water Harvesting Programme\n## Details\nRain Water Harvesting and Runoff Management Programme\nProject Area : All Districts (Except Chennai and Nilgiris)\nNABARD assisted Rain Water Harvesting Programme\nProject Area: Kanchipuram, Thiruvallur, Villupuram, Cuddalore, Vellore, Salem, Erode, Namakkal, Trichy, Perambalur, Karur, Dindigul, Theni, Virudhunagar, Ramnad, Sivaganga, Thoothukudi, Coimbatore and Nilgiris.\nDetails of Works: Percolation ponds; Major, medium and minor check dams; Farm Ponds; Rejuvenation of unused wells; Village tanks / Ooranies\nBenefits offered (Subsidy): 100% grant is provided on cost of works taken up in community lands. However, the beneficiaries are required to contribute 10% of the cost of works (it is 5% in case of SC/ST) in cash which will be deposited in the name of the Village Development Association / Watershed Association for future maintenance of the assets created. 90% subsidy is provided on cost of works in patta lands and the remaining 10% is collected as beneficiary share\nOfficer to be approached: Assistant Executive Engineer, AED in the Revenue Division. Executive Engineer , AED in the District; Superintending Engineer , AED in the Region; Chief Engineer, Agricultural Engineering Department; Nandanam, Chennai-35; Phone 2435 2686 , 2435 2622"
+    },
+    {
+      "chunk_id": "state_9",
+      "scheme_title": "Replacement of old Pumpsets with new Pumpsets",
+      "aliases": [],
+      "level": "state",
+      "state": "Tamil Nadu",
+      "crop": "Paddy",
+      "source_file": "state_9.md",
+      "source_url": "https://agritech.tnau.ac.in/expert_system/paddy/Schemes.html#sls",
+      "officers": [
+        "Assistant Executive Engineer",
+        "Superintending Engineer",
+        "Executive Engineer",
+        "Chief Engineer"
+      ],
+      "subsidies": [
+        "Pump sets below 5 HP; For SC/ST Farmers: Subsidy of Rs.3500 or 50% of the cost of the pump set Whichever is less; For Other Farmers: Subsidy of Rs.2500 or 25% of the cost of the pump set. Whichever is less.",
+        "Pump sets of 5 HP & above; For SC/ST Farmers: Subsidy of Rs.6000 or 50% of the cost of the pump set Whichever is less; For Other Farmers: Subsidy of Rs.5000 or 25% of the cost of the pump set. Whichever is less.",
+        "Cost of renewal of panel and other electrical accessories; For SC/ST Farmers: Subsidy of Rs.1500 or 50% of the cost of panel Whichever is less.; For Other Farmers: Subsidy of Rs.1500 or 50% of the cost of panel Whichever is less."
+      ],
+      "text": "Scheme: Replacement of old Pumpsets with new Pumpsets\n## Details\nName of Scheme: Replacement of old Pumpsets with new Pumpsets\nProject Area: All Districts (except Chennai.)\nDetails of Works: Replacement of old, inefficient electrical pumpsets with new BIS pumpsets and Renewal of Electrical accessories\nBenefits offered(Subsidy)\nDescription | For SC/ST Farmers | For Other Farmers\nPump sets below 5 HP | Subsidy of Rs.3500 or 50% of the cost of the pump set Whichever is less | Subsidy of Rs.2500 or 25% of the cost of the pump set. Whichever is less.\nPump sets of 5 HP & above | Subsidy of Rs.6000 or 50% of the cost of the pump set Whichever is less | Subsidy of Rs.5000 or 25% of the cost of the pump set. Whichever is less.\nCost of renewal of panel and other electrical accessories | Subsidy of Rs.1500 or 50% of the cost of panel Whichever is less. | Subsidy of Rs.1500 or 50% of the cost of panel Whichever is less.\nEligibility: The farmers having agricultural wells with old, inefficient Electrical pump sets in all the districts of Tamil Nadu (except Chennai)\nOfficer to be approached: Assistant Executive Engineer , AED in the Revenue Division; Executive Engineer, AED in the District; Superintending Engineer, AED in the Region; Chief Engineer, Agricultural Engineering Department, Nandanam, Chennai-35. Phone 2435 2686 , 2435 2622"
+    }
+  ]
+}

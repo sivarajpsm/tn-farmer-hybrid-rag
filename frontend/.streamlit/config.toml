@@ -1,0 +1,22 @@
+# The look of the page. Streamlit reads this file when it starts,
+# so stop and start Streamlit after you change something here.
+
+[server]
+# Lets the page load our font from the folder "static".
+enableStaticServing = true
+
+[theme]
+base = "light"
+primaryColor = "#1F6F50"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#EDF3F0"
+textColor = "#1B2B26"
+borderColor = "#CBD6D0"
+baseRadius = "small"
+font = "Anek Tamil, sans-serif"
+
+# Anek Tamil has Latin and Tamil letters in one family.
+[[theme.fontFaces]]
+family = "Anek Tamil"
+url = "app/static/AnekTamil.woff2"
+weight = "100 800"

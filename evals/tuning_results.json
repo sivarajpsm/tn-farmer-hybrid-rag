@@ -1,0 +1,52 @@
+{
+  "Hybrid": {
+    "best": {
+      "name": "FAISS x2, only RRF",
+      "faiss": 2.0,
+      "score": {
+        "rrf": 1.0,
+        "word_overlap": 0.0,
+        "graph": 0.0
+      }
+    },
+    "holdout": {
+      "FAISS alone": {
+        "hit_1": 0.8333333333333334,
+        "hit_3": 0.9166666666666666
+      },
+      "Before (PRD weights)": {
+        "hit_1": 0.5,
+        "hit_3": 0.9166666666666666
+      },
+      "After: FAISS x2, only RRF": {
+        "hit_1": 0.75,
+        "hit_3": 0.9166666666666666
+      }
+    }
+  },
+  "Hybrid + BM25": {
+    "best": {
+      "name": "FAISS x2, only RRF",
+      "faiss": 2.0,
+      "score": {
+        "rrf": 1.0,
+        "word_overlap": 0.0,
+        "graph": 0.0
+      }
+    },
+    "holdout": {
+      "FAISS alone": {
+        "hit_1": 0.8333333333333334,
+        "hit_3": 0.9166666666666666
+      },
+      "Before (PRD weights)": {
+        "hit_1": 0.5833333333333334,
+        "hit_3": 1.0
+      },
+      "After: FAISS x2, only RRF": {
+        "hit_1": 0.9166666666666666,
+        "hit_3": 0.9166666666666666
+      }
+    }
+  }
+}
