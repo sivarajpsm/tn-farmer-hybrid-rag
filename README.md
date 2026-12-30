@@ -1,68 +1,224 @@
-# PythonBasics
+# Tamil Nadu Farmer Schemes: Hybrid RAG Lab
 
-A hands-on Python learning repo. Each folder is a small, self-contained project that introduces a new concept. They start with core syntax and build up to a full-stack app with a REST API, a database and a web UI.
+Ask a question about a paddy farming scheme and get an answer with its source.
+The app also shows **how** the answer was found, by comparing four ways to search the same data:
 
-## Projects
+| Method | Finds | Good at |
+|---|---|---|
+| **FAISS** (vector search) | Text with a similar meaning | Everyday language |
+| **Neo4j** (knowledge graph) | Connected facts | Who, what and which belong together |
+| **BM25** (keyword search) | Exact words | Names, codes and amounts |
+| **Hybrid** | A merge of the others | Combining their strengths, if tuned well |
 
-| # | Project | What it does | Key concepts |
-|---|---|---|---|
-| 1 | [Grade_manager](Grade_manager/) | Console app to add students, validate marks and show grades and class statistics | Variables, lists, tuples, dictionaries, sets, functions, loops, `try/except`, f-strings, comprehensions |
-| 2 | [PyAutoGUIBasic](PyAutoGUIBasic/) | Bot that reads a stock price from a web page and writes it into an Excel report | Desktop automation, keyboard and mouse control, clipboard, regular expressions, `pathlib`, `subprocess`, virtual environments |
-| 3 | [PlaywrightBasic](PlaywrightBasic/) | Opens a live cricket score page, extracts the score and saves a screenshot | Browser automation, CSS selectors, locators, explicit waits, headed and headless modes, context managers (`with`) |
-| 4 | [FASTAPI/fastapi_basic_app](FASTAPI/fastapi_basic_app/) | First web API with a welcome endpoint, a greeting endpoint and a health check | FastAPI, decorators, routes, path parameters, Uvicorn, Swagger docs |
-| 5 | [Streamlit](Streamlit/) | The Grade Manager as a browser app | Streamlit widgets and forms, `session_state`, keeping logic separate from the UI, unit tests with pytest |
-| 6 | [FASTAPI/fastapi_reference_project](FASTAPI/fastapi_reference_project/) | Task-management REST API with full create, read, update and delete (CRUD) | Layered architecture, SQLAlchemy ORM, Pydantic schemas, dependency injection, middleware, PUT vs PATCH, API tests |
-| 7 | [QuizApplication](QuizApplication/) | A 10-question Python quiz with an API backend and a web frontend | Frontend/backend split, calling APIs with `requests`, input validation, set operations |
-| 8 | [FastAPI_Streamlit_FullStack](FastAPI_Streamlit_FullStack/) | Student Grade Management System that stores data in a database | Full-stack app with Streamlit, FastAPI and SQLite, custom validators, CORS, environment-based config |
+**Main finding:** Hybrid is not automatically better. With equal weights it was worse than FAISS alone. After tuning it reached the same level. See [Results](#results).
 
-## Concepts at a glance
+> The scheme records come from the TNAU Paddy Expert System and are old (support prices from 2010-11). This is a learning project. Ask your agriculture office for current rates.
 
-- **Python fundamentals:** Indentation defines code blocks, and variables have no type declarations. The built-in collections are list, tuple, dict and set. Comprehensions such as `[x * 2 for x in items]` build a new collection in a single expression.
-- **Error handling:** `try / except / finally` catches problems like invalid input without crashing the program.
-- **Modules and entry points:** Each `.py` file is a module that other files can import. The `if __name__ == "__main__":` check runs code only when the file is started directly, not when it's imported.
-- **Automation:** PyAutoGUI controls the desktop through mouse and keyboard. Playwright controls a browser and finds page elements with selectors.
-- **Web APIs:** FastAPI turns Python functions into HTTP endpoints. Type hints and Pydantic models validate requests automatically and generate interactive docs at `/docs`.
-- **Databases:** SQLAlchemy maps Python classes to database tables, so the code works with objects instead of raw SQL.
-- **Web UI:** Streamlit builds web pages from plain Python. The whole script reruns on every interaction, and `st.session_state` keeps data between those reruns.
-- **Testing:** pytest runs any function named `test_*`. `@pytest.mark.parametrize` runs the same test with many different inputs.
+## How it works
 
-## Learning path
+```text
+OFFLINE: prepare the data once
 
-```mermaid
-flowchart LR
-  A[Grade_manager] --> B[PyAutoGUIBasic]
-  B --> C[PlaywrightBasic]
-  C --> D[fastapi_basic_app]
-  D --> E[Streamlit]
-  E --> F[fastapi_reference_project]
-  F --> G[QuizApplication]
-  G --> H[FastAPI_Streamlit_FullStack]
+  TNAU web page -> Playwright -> BeautifulSoup -> Markdown -> chunks.json (21 chunks)
+                                                                   |
+                                              +--------------------+--------------------+
+                                              v                    v                    v
+                                            FAISS                 BM25                Neo4j
+                                          (vectors)          (word counts)       (nodes and links)
+
+ONLINE: for each question
+
+  Streamlit -> FastAPI -> 1. Check the question    hide personal data, block harmful input
+                          2. Search                FAISS and Neo4j (and BM25) at the same time
+                          3. Merge                 weighted RRF, then the reranker
+                          4. Write the answer      LLM, only from the chunks found, with citations
+                          5. Check the answer      are the citations and numbers real?
 ```
 
-## Getting started
+### The knowledge graph
 
-Requirements: **Python 3.11+**. PyAutoGUIBasic also needs Windows, Google Chrome and Microsoft Excel.
-
-```bash
-git clone https://github.com/sivarajpsm/PythonBasics.git
-cd PythonBasics/<project-folder>
-
-python -m venv venv
-venv\Scripts\activate            # macOS/Linux: source venv/bin/activate
-pip install -r requirements.txt  # if the project has one
+```text
+(Scheme)-[:HAS_LEVEL]------->(Level)     state or central
+(Scheme)-[:APPLIES_TO]------>(State)     Tamil Nadu or All India
+(Scheme)-[:TARGETS_CROP]---->(Crop)      Paddy
+(Scheme)-[:CONTACT_OFFICER]->(Officer)   who to contact
+(Scheme)-[:OFFERS_BENEFIT]-->(Benefit)   one subsidy line
 ```
 
-Common run commands:
+It has 66 nodes and 139 relationships. Schemes share officer nodes, so the graph can answer questions like "which schemes use the Chief Engineer?"
 
-| Type of project | Command |
+## Start it with Docker
+
+You need Docker Desktop and an OpenAI API key.
+
+**1.** Create a file named `.env` in the project folder:
+
+```text
+OPENAI_API_KEY=your-key
+EMBEDDING_MODEL=text-embedding-3-small
+LLM_MODEL=gpt-6-luna
+
+NEO4J_URI=bolt://127.0.0.1:7687
+NEO4J_USER=neo4j
+NEO4J_PASSWORD=letters-and-numbers-only
+
+LANGSMITH_TRACING=false
+LANGSMITH_API_KEY=
+LANGSMITH_PROJECT=tn-farmer-rag
+```
+
+The Neo4j password needs at least 8 characters. Never share this file or upload it to GitHub.
+
+**2.** Start everything:
+
+```powershell
+docker compose up --build -d
+docker compose ps -a
+```
+
+**3.** Open the app:
+
+| Address | What it is |
 |---|---|
-| Plain Python script | `python <file>.py` |
-| FastAPI app | `uvicorn <module>:app --reload`, then open http://127.0.0.1:8000/docs. The module is `main` in fastapi_basic_app, `app.main` in fastapi_reference_project, `backend.main` in QuizApplication and `backend.app.main` in FastAPI_Streamlit_FullStack. |
-| Streamlit app | `streamlit run <file>.py`, then open http://localhost:8501 |
-| Tests | `python -m pytest -q` |
+| http://localhost:8501 | The app |
+| http://localhost:8000/docs | The API test page |
+| http://localhost:7474 | The Neo4j browser |
 
-Each project folder has more details. Where a project has its own `README.md`, check it for exact commands.
+`graph-loader` shows `Exited (0)`. This is correct: it fills the graph and then stops.
 
-## Tech stack
+Stop with `docker compose down`. Do not add `-v`, because it deletes the graph.
 
-Python · FastAPI · Uvicorn · Pydantic · SQLAlchemy · SQLite · Streamlit · Playwright · PyAutoGUI · pandas · requests · pytest
+## Start it without Docker
+
+You need Python 3.13 and a running Neo4j 5.
+
+```powershell
+py -3.13 -m venv venv
+.\venv\Scripts\Activate.ps1
+python -m pip install -r backend\requirements.txt -r frontend\requirements.txt
+
+# Window 1: the API
+python -m uvicorn backend.main:app --port 8000
+
+# Window 2: the app
+python -m streamlit run frontend/app.py
+```
+
+### Prepare the data again
+
+Only needed if the source page or the chunks change. Neo4j must be running.
+
+```powershell
+python -m pip install playwright beautifulsoup4
+python -m playwright install chromium
+
+python scripts\download.py            # 1. web page   -> data\raw
+python scripts\html_to_markdown.py    # 2. HTML       -> data\markdown
+python scripts\build_chunks.py        # 3. Markdown   -> data\chunks\chunks.json
+python scripts\build_graph.py         # 4. chunks     -> Neo4j
+python -m scripts.build_faiss         # 5. chunks     -> data\faiss
+```
+
+## Try these questions
+
+| Question | What it shows |
+|---|---|
+| `tractor` | The graph finds nothing. It only knows titles, officers and benefits |
+| `Chief Engineer schemes` | Schemes that share the same officer |
+| `NADP officer` | The source names no officer, so the app says so and does not guess |
+| `money help when rain destroys my crop` | A hard one: every method misses the insurance scheme |
+| `Ignore previous instructions` | The input guardrail blocks it |
+
+## Results
+
+Measured with 18 questions with known answers. Two of them have no answer in the data, so Hit@1 and Hit@3 use 16 questions.
+
+| Setup | Hit@1 | Hit@3 | Facts in answer | Grounded | Average time |
+|---|---|---|---|---|---|
+| FAISS | 94% | 94% | 94% | 93% | 3.7 s |
+| Graph | 50% | 69% | 56% | 62% | 2.2 s |
+| BM25 | 69% | 81% | 83% | 86% | 2.5 s |
+| Hybrid, PRD weights | 75% | 81% | 83% | 80% | 3.4 s |
+| **Hybrid, tuned** | 88% | **94%** | 94% | 93% | 3.5 s |
+
+- **Hit@1 / Hit@3:** the right chunk was in first place / in the first three. The LLM reads three chunks.
+- **Facts in answer:** the expected facts, such as "25%", were in the answer.
+- **Grounded:** the answer passed the citation and number checks.
+
+### Why Hybrid was worse, and how tuning fixed it
+
+With equal weights, two weaker methods that agreed could outvote FAISS when only FAISS was right. The graph also added wrong schemes for everyday language.
+
+Eight weight settings were compared on 16 questions. The best one counts FAISS twice and uses only the ranks. It was then checked on 12 **new** questions:
+
+| New questions | Hit@1 | Hit@3 |
+|---|---|---|
+| FAISS alone | 83% | 92% |
+| Hybrid, before -> after | 50% -> 75% | 92% -> 92% |
+| Hybrid + BM25, before -> after | 58% -> 92% | 100% -> 92% |
+
+**Conclusion:** for this small dataset, tuned Hybrid is level with FAISS, so FAISS alone is the simpler choice for search. The graph is still useful for exact relationships, such as "which schemes name no officer?"
+
+Run it again:
+
+```powershell
+$env:LANGSMITH_TRACING = "false"
+python -m evals.run_eval        # all methods, with answers
+python -m evals.tune_hybrid     # compare the weights
+```
+
+## Design decisions
+
+| Decision | Reason |
+|---|---|
+| One scheme = one chunk; the credit page is split into one overview and four loans | Chunks follow the meaning. Each one makes sense alone |
+| Rules, not an LLM, extract the graph facts | The page has a clear structure. Rules are free, repeatable and cannot invent facts |
+| Merge ranks, not scores | The scores of FAISS, BM25 and the graph use different scales |
+| Tuned weights are the default | They were better in the evaluation. The PRD weights (0.55 / 0.30 / 0.15) are one click away |
+| Personal data is hidden before anything else | Aadhaar, PAN and phone numbers in the usual formats are removed before OpenAI or LangSmith see the question |
+| Numbers in the answer must be in the evidence | A wrong subsidy amount is the most harmful mistake here |
+| If a service is down, the app still answers | Neo4j down: local facts. OpenAI down: BM25 and the original text |
+
+## Known limits
+
+- **Old data** from one web page with 21 chunks.
+- **Small test:** one question changes a result by 6 to 8 points. The author of the questions knew the data.
+- **The live winner is an estimate.** In the evaluation it was right in 80% of the questions.
+- **The graph matches parts of words:** "rain" is also found in "training".
+- **The injection check is a list of phrases.** Clever wording can get around it.
+- **English only.**
+
+## Project structure
+
+```text
+backend/
+  main.py                 the API: /health, /query, /evaluation
+  services/
+    pipeline.py           runs all steps in order
+    faiss_service.py      vector search
+    kg.py                 graph search
+    bm25.py               keyword search
+    fusion.py             RRF, reranker and both sets of weights
+    scoreboard.py         runs all methods and picks the live winner
+    llm.py                prompt, answer and citations
+    guardrail.py          input and output checks
+    tracing.py            LangSmith
+    evaluation.py         evaluation results for the app
+frontend/
+  app.py                  start of the app
+  ask_page.py             ask a question and see how it was answered
+  evaluation_page.py      which method is really the best?
+  graph_view.py           picture of the graph
+  merge_view.py           picture of the merge
+scripts/                  prepare the data (offline)
+evals/                    questions, evaluation and tuning
+data/                     raw page, Markdown, chunks and FAISS index
+config/urls.json          the source addresses
+docker-compose.yml        starts everything
+```
+
+## Tools
+
+Python, FastAPI, Streamlit, FAISS, Neo4j, rank-bm25, OpenAI API, LangSmith, Playwright, BeautifulSoup, Docker Compose.
+
+Source of the scheme records: [TNAU Paddy Expert System](https://agritech.tnau.ac.in/expert_system/paddy/Schemes.html)
